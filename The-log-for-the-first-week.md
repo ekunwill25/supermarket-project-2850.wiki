@@ -8,6 +8,7 @@ Before meeting with the advisor, we had already completed all the preparation wo
 During the meeting with the product complexity team, we gained a more comprehensive understanding of this project. Through the mentor's explanations and our questions, we learned many important suggestions and shortcomings.
 
 Suggestions: Read a large lot of books by Don Norman and Jakob Nielsen/The designed persona needs to conform to the public (can represent the majority of groups)/Designing according to principles just incase it fails, we can fix it according to principles/
+
 Shortcomings:We should not assign tasks arbitrarily; they should be allocated based on personal strengths and enthusiasm/We need to schedule two rotating roles each week/We can change the technical structure to gain stronger support.
 
 This is notes of meeting:
