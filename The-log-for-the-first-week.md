@@ -19,6 +19,5 @@ This is notes of meeting:
 Over the weekend, we discussed on WhatsApp our supermarket style and the products we sell.
 
 
-![2011772404018_ pic](https://github.com/user-attachments/assets/62bca2f6-3a0d-4f2a-a4f5-0befaf7296b3)
 ![2021772404020_ pic](https://github.com/user-attachments/assets/575ee4d7-1a33-471b-a559-cfacd93c1212)
 ![2031772404021_ pic](https://github.com/user-attachments/assets/65e41600-317f-444c-81f0-87c7443e738f)
