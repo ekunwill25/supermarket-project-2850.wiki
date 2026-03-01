@@ -15,7 +15,9 @@ This is notes of meeting:
 ![1991772403821_ pic](https://github.com/user-attachments/assets/90cb0661-b9d9-4870-9c0f-89f33809a0ff)
 ![2001772403833_ pic](https://github.com/user-attachments/assets/c297a664-ee70-48c7-a8d7-bc8eca8c9c9a)
 
+
 Over the weekend, we discussed on WhatsApp our supermarket style and the products we sell.
+
 
 ![2011772404018_ pic](https://github.com/user-attachments/assets/62bca2f6-3a0d-4f2a-a4f5-0befaf7296b3)
 ![2021772404020_ pic](https://github.com/user-attachments/assets/575ee4d7-1a33-471b-a559-cfacd93c1212)
