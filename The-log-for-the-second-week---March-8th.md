@@ -17,3 +17,6 @@ A research document was created post-meeting, and it hosts the sample products o
 And we proceded to do this for the rest of the products including the products in household.
 LINK: https://leeds365-my.sharepoint.com/:w:/g/personal/trvk9671_leeds_ac_uk/IQAo6I6e6dZlSZntLIWOeUNsAX5ujUGGsU8TNclpjBiNfxg?e=sXhcvR
 
+In the evening, the second draft of the  wireframes were completed, and it contained the visuals of the five frontend pages that we will be working on for our project. The wireframes were made on figma because  we found that it was easier to create higher-quality wireframes using the page that supports their creation rather than drawing it on pen and paper. It provided us with structure and help in the creation of the wireframes that we will be basing our work on. The wireframes stayed true in concept to the original drafts, and the wireframe for the warehouse frontend page is still being  worked on.
+LINK: https://www.figma.com/design/YzvwpyunxA9oYDsXEUvVdq/COMP2850-Project?node-id=0-1&p=f
+
