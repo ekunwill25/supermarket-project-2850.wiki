@@ -1,4 +1,4 @@
-#Groceries (7-10 each) 
+# Groceries (7-10 each) 
 
 Categories: Alcohol 
 
