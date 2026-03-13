@@ -1,6 +1,6 @@
 # Groceries (7-10 product for each type) 
 
-Categories: Alcohol 
+## Categories: Alcohol 
 
 Product and price:  
 
@@ -10,7 +10,7 @@ Chateau Calon Segur Gift Set 1998, 2003, 2005, 2006, 2009, 2010, $1199.99
 
  
 
-Categories: Breakfast 
+## Categories: Breakfast 
 
 Product and price: 
 
@@ -32,7 +32,7 @@ Post, Honey Bunches of Oats with Almonds Cereal, 50 oz, $ 7.39
 
  
 
-Categories: Cheese and diary 
+## Categories: Cheese and diary 
 
 Product and price:  
 
@@ -52,7 +52,7 @@ Kraft Singles American Cheese, $14.29
 
  
 
-Categories: Meat 
+## Categories: Meat 
 
 Product and price:  
 
@@ -72,7 +72,7 @@ Nature 100% Grass-Fed New Zealand Lamb Premium Selection Box 9, $134.99
 
  
 
-Categories: Organic 
+## Categories: Organic 
 
 Product and price: 
 
@@ -92,7 +92,7 @@ Kirkland Signature Organic Peanut Butter, 28 oz, 2-count, $11.69
 
  
 
-Categories: Snacks 
+## Categories: Snacks 
 
 Product and price:  
 
@@ -116,7 +116,7 @@ Frito Lay Classic Mix, 1 oz, Variety Pack, 54-count, $23.49
 
  
 
-Categories: Seafood 
+## Categories: Seafood 
 
 Product and price:  
 
@@ -137,7 +137,7 @@ Northern Fish Smoked Salmon Variety Pack (10/4 Oz. Per Fillet), 2.5 lbs, $89.99
 
 # Household (7-10 each) 
 
-Categories: Cleaning supplies 
+## Categories: Cleaning supplies 
 
 Product and price: 
 
@@ -157,7 +157,7 @@ MomRemedy Hydrogen Peroxide Based Cleaner & Stain Remover, Lemon, 24 fl oz + 64 
 
  
 
-Categories: Emergency kits and supplies 
+## Categories: Emergency kits and supplies 
 
 Product and price: 
 
@@ -177,7 +177,7 @@ Mountain House Southwest Faves Kit, 10 Pouches, 20 Total Servings, 69.99
 
  
 
-Categories: Health and personal care 
+## Categories: Health and personal care 
 
 Product and price: 
 
@@ -201,7 +201,7 @@ Kirkland Signature Extra Strength Acetaminophen 500 mg., 400 Gelcaps, 19.99
 
  
 
-Categories: Laundry Detergent and supplies 
+## Categories: Laundry Detergent and supplies 
 
 Product and price:  
 
@@ -221,7 +221,7 @@ Bounce Select a Size Fabric Softener Dryer Sheets, Outdoor Fresh, 400-count, $10
 
  
 
-Categories: Papper and plastic product 
+## Categories: Papper and plastic product 
 
 Product and price:  
 
