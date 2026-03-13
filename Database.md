@@ -1,6 +1,6 @@
 # Groceries (7-10 product for each type) 
 
-## Categories: Alcohol 
+### Categories: Alcohol 
 
 Product and price:  
 
