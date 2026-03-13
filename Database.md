@@ -1,4 +1,4 @@
-# Groceries (7-10 each) 
+# Groceries (7-10 product for each type) 
 
 Categories: Alcohol 
 
@@ -133,3 +133,110 @@ Coastal Seafood Frozen Lobster Tails 12 Count (6 - 8 oz.), $249.99
 Cleaned Branzino Fish (12-18 Oz. Per Fish), Min 7 Count, 10 Lbs, $159.99 
 
 Northern Fish Smoked Salmon Variety Pack (10/4 Oz. Per Fillet), 2.5 lbs, $89.99 
+
+
+# Household (7-10 each) 
+
+Categories: Cleaning supplies 
+
+Product and price: 
+
+Clorox Disinfecting Wipes, Variety Pack, 85-count, 5-pack, $17.99 
+
+Kirkland Signature Flex-Tech 13-Gallon Kitchen Trash Bag, 200-count, $19.99 
+
+Clorox ToiletWand Disposable Toilet Cleaning System, Rainforest Rush, 1 Wand & 36 Refills, $21.99 
+
+Swiffer Duster Heavy Duty Dusting Kit, 1 Handle + 17 Refills, $17.49 
+
+Simple Green All-Purpose Cleaner, 32 fl oz + 140 fl oz Refill, $11.49 
+
+Palmolive Ultra Strength Liquid Dish Soap, 102 fl oz, $10.69 
+
+MomRemedy Hydrogen Peroxide Based Cleaner & Stain Remover, Lemon, 24 fl oz + 64 fl oz Refill, $24.99 
+
+ 
+
+Categories: Emergency kits and supplies 
+
+Product and price: 
+
+ReadyWise 150 Serving Emergency Food Bucket (150 Total Servings), $89.99 
+
+Augason Farms Deluxe 30-Day Emergency Food Supply 5-Gallon Survival Food with 72-Hour Be Ready “On-The-Go” Kit, $109.99 
+
+Mountain House Classic Meal Assortment Bucket (24 Total Servings), Freeze-Dried Backpacking & Camping Food, $99.99 
+
+Chef's Banquet One Month Emergency Food Supply (380 Total Servings), $199.99 
+
+OvaEasy Whole Egg Crystals #10 Cans, 2-pack (144 Total Eggs), $104.99 
+
+Ready Project Portable Deluxe Emergency Water Purification Kit, $179.99 
+
+Mountain House Southwest Faves Kit, 10 Pouches, 20 Total Servings, 69.99 
+
+ 
+
+Categories: Health and personal care 
+
+Product and price: 
+
+Harry's Chrome Edition Razor Set 13 Cartridges + 1 Handle, $19.47 
+
+Philips Norelco All-in-One Electric 24-in-1 Beard, Hair and Body Trimmer, $59.99 
+
+Crest 3D White Advanced Whitening Toothpaste, 5.2 oz, 5-count, 13.99 
+
+Crest Pro Health Advanced Toothpaste, 5.9 oz, 5-pack, $12.99 
+
+Oral-B CrossAction Advanced Soft Bristle Toothbrush, 8-pack, $15.99 
+
+Oral-B iO Series 3 Perfect Clean & Whiten Rechargeable Electric Toothbrush, $69.99 
+
+Kirkland Signature Aller-Tec, 365 Tablets, 11.99 
+
+Theraflu Severe Cold Relief Medicine Powder, 24 Packets, 24.99 
+
+Kirkland Signature Extra Strength Acetaminophen 500 mg., 400 Gelcaps, 19.99 
+
+ 
+
+Categories: Laundry Detergent and supplies 
+
+Product and price:  
+
+Tide Ultra Concentrated Liquid Laundry Detergent, 152 Loads, 170 fl oz, $24.99 
+
+Tide Pods HE Laundry Detergent Pods, Spring Meadow, 156-count, $34.99 
+
+All Free & Clear Plus+ Liquid Laundry Detergent, 160 Loads, 200 fl oz, $18.99 
+
+Tide Pods HE Laundry Detergent Pods, Free & Gentle, 152-count, $34.99 
+
+Kirkland Signature Ultra Clean HE Liquid Laundry Detergent, 146 loads, 194 fl oz, $21.49 
+
+Downy Ultimate Infusions In-Wash Scent Booster Beads, Whimsical Wonder, 24.5 oz, $13.99 
+
+Bounce Select a Size Fabric Softener Dryer Sheets, Outdoor Fresh, 400-count, $10.99 
+
+ 
+
+Categories: Papper and plastic product 
+
+Product and price:  
+
+Charmin Ultra Soft Bath Tissue, 2-Ply, 213 Sheets, 30 Rolls, $ 7.99 
+
+Marathon Dinner Napkin, 1/8 Fold, 2-Ply, 300-count, 3-pack, $24.99 
+
+Kirkland Signature Elegant Plastic Plates, Variety Pack, White, 50-count, $15.49 
+
+Chinet Classic Dinner 10-3/8" Paper Plate, 165-count, $19.99 
+
+Kirkland Signature Facial Tissue, 3-Ply, 84-count, 12-pack, $19.99 
+
+Kirkland Signature Facial Tissue, 2-Ply, 110-count, 30-pack, $34.99 
+
+Kirkland Signature Gallon Plus Freezer Bags, 192-count, $15.99 
+
+Ziploc Slider Storage Bag, Variety Pack, 144-count, $14.99 
