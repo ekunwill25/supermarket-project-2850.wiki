@@ -1,6 +1,6 @@
 ##  Persona 1 – Customer 
 
-### Name: Dave 
+Name: Dave 
 Role: Supermarket Customer 
 
 Context & Role 
