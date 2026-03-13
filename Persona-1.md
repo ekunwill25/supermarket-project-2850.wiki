@@ -1,8 +1,6 @@
-# We have created few personas for the project.
+# Persona 1 – Customer 
 
-## Persona 1 – Customer 
-
-Name: Dave 
+## Name: Dave 
 Role: Supermarket Customer 
 
 Context & Role 
