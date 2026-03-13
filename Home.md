@@ -17,7 +17,7 @@ Have access to a dedicated analytics portal displaying sales metrics and trends.
 |------|----------------------|
 | Tanuushre Vejayan | |
 | Geoffrey Tong | |
-| Chen When | |
+| Weiru Chen | |
 | Ekundayo William Ladepo | |
 
 ---
