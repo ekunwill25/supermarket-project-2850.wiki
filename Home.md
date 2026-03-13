@@ -15,7 +15,7 @@ Have access to a dedicated analytics portal displaying sales metrics and trends.
 ## Team Members
 | Name | Primary Responsibility |
 |------|----------------------|
-| Tanuushre Vjay | |
+| Tanuushre Vejayan | |
 | Geoffrey Tong | |
 | Chen When | |
 | Ekundayo William Ladepo | |
