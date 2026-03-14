@@ -11,6 +11,7 @@
 ---
 
 ## Meeting Content
+｜ ｜ ｜ ｜ ｜
 | Meeting number | Description of Meeting | What will be done at the next meeting | attendance ｜
 |------|----------------------|
 | The first meeting | Decide on the initial role allocation and prepare for the first meeting with the Product Owner |
