@@ -12,16 +12,16 @@
 |------|----------------------|
 | March 8th | This week we read a large number of books by Dom Norman and Jakob Nielsen, and used the knowledge we learned to refine and improve our framework and pages. In addition, we browsed many supermarket websites to select products suitable for our project.On Thursday, we discussed the issue of personnel rotation through an online meeting. Finally, we decided to carry out the personnel rotation in a clockwise direction. 
 | March 8th | Monday evening after the lecture, we decided to host a group meeting about the product research and the current upkeep of the project. We decided the 7 sub-categories for Household and Groceries. We also decided that more will be added to the log of the first week wiki, so we took a break and backtracked the events of week 1.In the meeting we decided that we would continue the wireframes, and we were also discussing what programming languages would be ideal for the project, something that every member in the group can use and something that would make sense for a webpage. We put some languages in the air, such as kotlin, javascript, css and html. However, this is a topic that we will come back to discuss either in the product owner meeting or later on during the week. 
-| March 11th | A research document was created post-meeting, and it hosts the sample products of the first two sections that we decided to work on first as a group. We started off first with groceries, and we made sure that we added between 7 and 10 products in each sub category. The order of structure for each product listing was:[NAME], [SIZE], [COUNT], [PRICE in USD].And we proceded to do this for the rest of the products including the products in household.In the evening, the second draft of the  wireframes were completed, and it contained the visuals of the five frontend pages that we will be working on for our project. The wireframes were made on figma because  we found that it was easier to create higher-quality wireframes using the page that supports their creation rather than drawing it on pen and paper. It provided us with structure and help in the creation of the wireframes that we will be basing our work on. The wireframes stayed true in concept to the original drafts, and the wireframe for the warehouse frontend page is still being  worked on. |
+
 
 ---
 
 ## 【Third Week Story】
 | date | What happened |
 |------|----------------------|
-
-
-
+| March 11th | A research document was created post-meeting, and it hosts the sample products of the first two sections that we decided to work on first as a group. We started off first with groceries, and we made sure that we added between 7 and 10 products in each sub category. The order of structure for each product listing was:[NAME], [SIZE], [COUNT], [PRICE in USD].And we proceded to do this for the rest of the products including the products in household.In the evening, the second draft of the  wireframes were completed, and it contained the visuals of the five frontend pages that we will be working on for our project. The wireframes were made on figma because  we found that it was easier to create higher-quality wireframes using the page that supports their creation rather than drawing it on pen and paper. It provided us with structure and help in the creation of the wireframes that we will be basing our work on. The wireframes stayed true in concept to the original drafts, and the wireframe for the warehouse frontend page is still being  worked on. |
+｜ March 13th ｜ We had the second meeting with the Product Owner at 1:30 p.m. This meeting might not have been pleasant for any of us, as it made us realize how far behind our GitHub project is and how big the gap is compared with other groups. Fortunately, however, this meeting made us realize the seriousness of the matter and we learned how to set up GitHub correctly. After the meeting, we plan to try our best to catch up with the progress over the weekend. ｜
+｜  ｜  ｜
 
 
 
