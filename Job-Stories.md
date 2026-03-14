@@ -23,6 +23,7 @@
 ｜ March 13th ｜ We had the second meeting with the Product Owner at 1:30 p.m. This meeting might not have been pleasant for any of us, as it made us realize how far behind our GitHub project is and how big the gap is compared with other groups. Fortunately, however, this meeting made us realize the seriousness of the matter and we learned how to set up GitHub correctly. After the meeting, we plan to try our best to catch up with the progress over the weekend. ｜
 | March 11th | After realizing that our progress was lagging behind, everyone began to work hard to set up GitHub, such as creating new issues, rewriting the ReadMe, and writing wiki documents in the correct form. When encountering some problems, we will share and discuss them on Whatsapp. ｜
 
+---
 
 
 
