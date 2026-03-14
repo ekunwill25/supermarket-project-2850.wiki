@@ -11,7 +11,7 @@
 ---
 
 ## Meeting Content
-| | |
+| Meeting number | Description of Meeting | What will be done at the next meeting | attendance ｜
 |------|----------------------|
 | The first meeting | Decide on the initial role allocation and prepare for the first meeting with the Product Owner |
 | The second meeting | The Product Owner introduced the requirements and planning of the project to us and gave suggestions on our work |
@@ -20,7 +20,7 @@
 
 ---
 
-## Meeting Minutes
+## Detailed Meeting Content 
 | | | 
 |------|----------------------|
 | The first meeting | 【1】We assigned roles based on our individual strengths and enthusiasm for the tasks：【 Personas(geoffrey)  Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay) Part B: Frontend (vjay)  Database (geoffrey) 】 【2】We plan to have a deeper understanding of the project and obtain methods to improve work efficiency in the next meeting with the Product Owner | 
