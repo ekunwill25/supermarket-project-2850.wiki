@@ -6,5 +6,5 @@
 | March 1st | Over the weekend, we discussed on WhatsApp our supermarket style and the products we sell. It was decided that the supermarket style that we as a group will follow will be Costco's supermarket style (wholesale). We decided that this would suit the group perfectly as it allows us to include a wide range of products on our website without any product looking "out of place". |
 
 ---
----
+
 
