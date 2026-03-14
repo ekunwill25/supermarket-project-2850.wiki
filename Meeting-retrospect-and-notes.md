@@ -14,7 +14,7 @@
 | Meeting number | Description of Meeting | What will be done at the next meeting | attendance |
 |----------------|------------------------|---------------------------------------|------------|
 | Meeting1 | Decide on the initial role allocation and prepare for the first meeting with the Product Owner | Ask the Product Owner questions about the work to understand the scoring criteria of the project | 3/4 【William】 【Chen】 【Geoffrey】 |
-| Meeting2 | The Product Owner introduced the requirements and planning of the project to us and gave suggestions on our work | Discuss the style of the supermarket and the goods for sale ｜ 4/4 【William】 【Chen】 【Geoffrey】 【Vjay】 ｜
+| Meeting2 | The Product Owner introduced the requirements and planning of the project to us and gave suggestions on our work | Discuss the style of the supermarket and the goods for sale ｜4/4 【William】 【Chen】 【Geoffrey】 【Vjay】｜
 | Meeting3 | Discuss the goods to be sold in the supermarket and decide on the rotational staff for each week | 
 | Meeting4 | The Product Owner pointed out the problems of our work and showed us the correct template | 
 
