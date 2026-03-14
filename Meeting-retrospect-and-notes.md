@@ -9,6 +9,7 @@
 | The fourth meeting | March 13th in Bragg 2.03 |
 
 ---
+
 ## Meeting Content
 | | |
 |------|----------------------|
@@ -18,3 +19,16 @@
 | The fourth meeting | The Product Owner pointed out the problems of our work and showed us the correct template |
 
 ---
+
+## Meeting Minutes
+| | | 
+|------|----------------------|
+| The first meeting | Personas (geoffrey)   Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay)
+Part B: Frontend (vjay)  Database (geoffrey)| 
+| The second meeting | | 
+| The third meeting | | 
+| The fourth meeting | | 
+
+
+
+
