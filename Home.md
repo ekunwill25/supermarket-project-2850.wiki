@@ -13,12 +13,12 @@ Have access to a dedicated analytics portal displaying sales metrics and trends.
 ---
 
 ## Team Members
-| Name | Primary Responsibility |
-|------|----------------------|
-| Tanuushre Vejayan | |
-| Geoffrey Tong | |
-| Weiru Chen | |
-| Ekundayo William Ladepo | |
+| Name | Primary Responsibility | Secondary Responsibility | Third Responsibility | Fourth Responsibility |
+|------|------------------------|--------------------------|----------------------|-----------------------|
+| Tanuushre Vejayan | | | | |
+| Geoffrey Tong | | | | |
+| Weiru Chen | | | | |
+| Ekundayo William Ladepo | | | | |
 
 ---
 
