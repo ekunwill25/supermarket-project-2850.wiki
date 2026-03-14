@@ -5,4 +5,5 @@
 | The third meeting | March 9th on Teams online |
 | The fourth meeting | March 13th in Bragg 2.03 |
 
+---
 ## Meeting Content
