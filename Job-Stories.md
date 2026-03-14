@@ -14,8 +14,12 @@
 | March 8th | Monday evening after the lecture, we decided to host a group meeting about the product research and the current upkeep of the project. We decided the 7 sub-categories for Household and Groceries. We also decided that more will be added to the log of the first week wiki, so we took a break and backtracked the events of week 1.In the meeting we decided that we would continue the wireframes, and we were also discussing what programming languages would be ideal for the project, something that every member in the group can use and something that would make sense for a webpage. We put some languages in the air, such as kotlin, javascript, css and html. However, this is a topic that we will come back to discuss either in the product owner meeting or later on during the week. 
 | March 11th | A research document was created post-meeting, and it hosts the sample products of the first two sections that we decided to work on first as a group. We started off first with groceries, and we made sure that we added between 7 and 10 products in each sub category. The order of structure for each product listing was:[NAME], [SIZE], [COUNT], [PRICE in USD].And we proceded to do this for the rest of the products including the products in household.In the evening, the second draft of the  wireframes were completed, and it contained the visuals of the five frontend pages that we will be working on for our project. The wireframes were made on figma because  we found that it was easier to create higher-quality wireframes using the page that supports their creation rather than drawing it on pen and paper. It provided us with structure and help in the creation of the wireframes that we will be basing our work on. The wireframes stayed true in concept to the original drafts, and the wireframe for the warehouse frontend page is still being  worked on. |
 
-
 ---
+
+## Third Week Story
+| date | What happened |
+|------|----------------------|
+
 
 
 
