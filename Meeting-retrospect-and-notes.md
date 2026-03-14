@@ -23,14 +23,14 @@
 ## Meeting Minutes
 | | | 
 |------|----------------------|
-| The first meeting | 1.We assigned roles based on our individual strengths and enthusiasm for the tasks：【 Personas(geoffrey)  Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay) Part B: Frontend (vjay)  Database (geoffrey)】 2.We plan to have a deeper understanding of the project and obtain methods to improve work efficiency in the next meeting with the Product Owner | 
+| The first meeting | 【1】We assigned roles based on our individual strengths and enthusiasm for the tasks：【 Personas(geoffrey)  Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay) Part B: Frontend (vjay)  Database (geoffrey)】 【2】We plan to have a deeper understanding of the project and obtain methods to improve work efficiency in the next meeting with the Product Owner | 
 
 ---
 | | |
 |------|----------------------|
-| The second meeting | 1.Use a stack that compliment with itself and choose a stack that you are familiar with.Then justify why you have chosen the stack 2.Read a lot of book of Don Norman and Jakob Nielsen 3.Designing according to principlesJust incase it fails, we can fix itaccording to principles 4.Setup the wiki, Documentation Put everthing in the wiki and we can clean later 5.Using STAR technique when presenting 6.Put 2 people per team or switch roles 7.Change the technical stack for more support. | 
-| The third meeting | We decided to sell 11 kinds of goods （Alcohol， Breakfast， Cheese and diary， Meat ， Organic Snacks， Seafood， Cleaning supplies， Emergency kits and supplies ，Health and personal care， Laundry Detergent and supplies， Papper and plastic product）| 
-| The fourth meeting | 1.features and functions should be sorted before easter break,minor adjustments after easter break 2.merge branches once or twice a week 3.git push to remote then merge to main (done by 1 person)4.Issues- need to be assigned and tagged 5.Actions- need workflow 6.Wiki -Home message should be add more and use correct terminology 7.Everyone needs to create new issues and become a contributor | 
+| The second meeting | 【1】Use a stack that compliment with itself and choose a stack that you are familiar with.Then justify why you have chosen the stack 【2】Read a lot of book of Don Norman and Jakob Nielsen 【3】Designing according to principlesJust incase it fails, we can fix itaccording to principles 【4】Setup the wiki, Documentation Put everthing in the wiki and we can clean later 【5】Using STAR technique when presenting 【6】Put 2 people per team or switch roles 【7】Change the technical stack for more support. | 
+| The third meeting | We decided to sell 11 kinds of goods：【Alcohol、Breakfast、 Cheese and diary、 Meat、 Organic Snacks、 Seafood、 Cleaning supplies、 Emergency kits and supplies、Health and personal care、 Laundry Detergent and supplies、 Papper and plastic product】 | 
+| The fourth meeting | 【1】features and functions should be sorted before easter break,minor adjustments after easter break 【2】merge branches once or twice a week 【3】git push to remote then merge to main (done by 1 person) 【4】Issues- need to be assigned and tagged 【5】Actions- need workflow 【6】Wiki -Home message should be add more and use correct terminology 【7】Everyone needs to create new issues and become a contributor | 
 
 ---
 
