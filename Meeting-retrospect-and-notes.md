@@ -1,6 +1,7 @@
 ## Meeting Time And Place
 
 |------|---------|
+
 |The first meeting|February 23rd in Laidlaw |
 |The second meeting|February 27th in Bragg 2.03 |
 |The third meeting|March 9th on Teams online |
