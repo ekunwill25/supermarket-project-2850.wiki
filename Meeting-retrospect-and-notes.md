@@ -23,7 +23,7 @@
 ## Meeting Minutes
 | | | 
 |------|----------------------|
-| The first meeting | Personas (geoffrey)   Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay)Part B: Frontend (vjay)  Database (geoffrey)| 
+| The first meeting | We assigned roles based on our individual strengths and enthusiasm for the tasks ：【 Personas(geoffrey)  Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay) Part B: Frontend (vjay)  Database (geoffrey)】| 
 
 ---
 | | |
