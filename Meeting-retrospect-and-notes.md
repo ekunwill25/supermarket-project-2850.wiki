@@ -23,10 +23,8 @@
 ## Meeting Minutes
 | | | 
 |------|----------------------|
-| The first meeting | Personas (geoffrey)   Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay)
-Part B: Frontend (vjay)  Database (geoffrey)| 
-| The second meeting | 1.Use a stack that compliment with itself and choose a stack that you are familiar with.Then justify why you have chosen the stack.2.Read a lot of book of Don Norman and Jakob Nielsen
-3.Designing according to principlesJust incase it fails, we can fix it according to principles.
+| The first meeting | Personas (geoffrey)   Wireframes (william)  Frontend (Vjay)   Database (geoffrey)   Github (william ) Part.A: sprit (geoffrey)  Testing(william)  Documentation (chen)  Integration (viay)Part B: Frontend (vjay)  Database (geoffrey)| 
+| The second meeting | 1.Use a stack that compliment with itself and choose a stack that you are familiar with.Then justify why you have chosen the stack.2.Read a lot of book of Don Norman and Jakob Nielsen3.Designing according to principlesJust incase it fails, we can fix itaccording to principles.
 4.Setup the wiki, Documentation Put everthing in the wiki and we can clean later.5.Using STAR technique when presenting 6.Put 2 people per team or switch roles7.Change the technical stack for more support. | 
 | The third meeting | | 
 | The fourth meeting | | 
