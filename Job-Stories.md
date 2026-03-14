@@ -1,4 +1,4 @@
-## First Week Story
+## 【First Week Story】
 | date | What happened |
 |------|----------------------|
 | February 23rd | Emails were sent out in the first week to introduce ourselves to eachother and learn about the members of the group.After learning about the group members, we quickly created a group on WhatsApp and decided online on a meeting time with the Product Owner, as well as decided to hold a brief offline meeting on the 23rd at Laidlaw to allocate tasks and prepare for the meeting with the Product Owner. |
@@ -7,7 +7,7 @@
 
 ---
 
-## Second Week Story
+## 【Second Week Story】
 | date | What happened |
 |------|----------------------|
 | March 8th | This week we read a large number of books by Dom Norman and Jakob Nielsen, and used the knowledge we learned to refine and improve our framework and pages. In addition, we browsed many supermarket websites to select products suitable for our project.On Thursday, we discussed the issue of personnel rotation through an online meeting. Finally, we decided to carry out the personnel rotation in a clockwise direction. 
@@ -16,7 +16,7 @@
 
 ---
 
-## Third Week Story
+## 【Third Week Story】
 | date | What happened |
 |------|----------------------|
 
