@@ -39,5 +39,7 @@ Have access to a dedicated analytics portal displaying sales metrics and trends.
 | TypeScript | Frontend type safety | Superset of JavaScript that catches errors at compile time; improves code reliability and maintainability in larger team projects |
 | HTML | Frontend markup structure | Standard language for structuring web content; works seamlessly with React components |
 | Tailwind CSS | Styling and UI components | Enables polished, accessible, and customisable UI without heavy CSS overhead |
+| Kotlin + JDBC| Backend database setting |Kotlin can create a modern, clean code, it is a more concise and safer version of Java. It can make the code finished in ffewer lines . And it also built-in features like null safety and better collections. JDBC is the official Java API for databases. It works with many databases like SQLite and MySQL. Which means my code is portable, I can switch databases without rewriting everything |
+
 
 ---
