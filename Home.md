@@ -38,6 +38,7 @@ Fourth Responsibility: The person should not switch their focus from any of thei
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/500px-HTML5_logo_and_wordmark.svg.png" width="80" style="margin: 10px"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/1280px-Tailwind_CSS_Logo.svg.png" width="80" style="margin: 10px"/>
   <img src="https://nehajain216.github.io/img/jdbc.png" width="80" style="margin: 10px"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/SQLite370.svg/500px-SQLite370.svg.png" width=80 style="margin: 10px"/>
 </div>
 
 ## Tech Stack
@@ -49,6 +50,7 @@ Fourth Responsibility: The person should not switch their focus from any of thei
 | HTML | Frontend markup structure | Standard language for structuring web content; works seamlessly with React components |
 | Tailwind CSS | Styling and UI components | Enables polished, accessible, and customisable UI without heavy CSS overhead |
 | Kotlin + JDBC| Backend database setting |Kotlin can create a modern, clean code, it is a more concise and safer version of Java. It can make the code finished in ffewer lines . And it also built-in features like null safety and better collections. JDBC is the official Java API for databases. It works with many databases like SQLite and MySQL. Which means my code is portable, I can switch databases without rewriting everything |
+| SQLite | Database storage | File-based and serverless, requiring no additional setup or configuration for smooth development |
 
 ### Justification
 
@@ -63,6 +65,8 @@ TypeScript: In a group project where multiple people are working on the same cod
 HTML: HTML is the foundational language of the web and an unavoidable part of any frontend project. It integrates seamlessly with React, meaning no additional tooling or abstraction is needed, including it explicitly signals that the team understands the full stack they are working with.
 
 Tailwind CSS: Tailwind's utility-first approach allows the group to style components directly in the markup without writing separate CSS files, which reduces context switching and keeps styles located with the components they affect. For a team project, this is important because it enforces visual consistency through defined design tokens, such as spacing, colour and typography, rather than relying on each person having the same CSS conventions.
+
+JDBC + SQLite: JDBC provides a standardised API for connecting the Kotlin backend to the SQLite database, acting as the bridge between the Ktor REST API and the data layer. Any team member can clone the repo and run the project immediately without configuring a database server, this makes JDBC + SQLite a pragmatic choice for a project where development speed and ease of collaboration are prioritised.
 
 ---
 
