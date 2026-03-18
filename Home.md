@@ -15,10 +15,18 @@ Have access to a dedicated analytics portal displaying sales metrics and trends.
 ## Team Members
 | Name | Primary Responsibility | Secondary Responsibility | Third Responsibility | Fourth Responsibility |
 |------|------------------------|--------------------------|----------------------|-----------------------|
-| Tanuushre Vejayan | | | | |
-| Geoffrey Tong | | | | |
-| Weiru Chen | | | | |
-| Ekundayo William Ladepo | | | | |
+| Tanuushre Vejayan | Frontend | Backend | Database | Documentation |
+| Geoffrey Tong | Database | Backend | Frontend | Documentation |
+| Weiru Chen | Documentation | Database | Frontend | Backend |
+| Ekundayo William Ladepo | Backend | Documentation | Frontend | Database |
+
+Primary Responsiblity: The main bulk of the specific members role, this should be their main focus and if there are any problems or bugs, it should come through to this person.
+
+Secondary Responsibility: This is part of the main bulk of a specific members role, however they are called upon if the first person (with the job as a primary responsibility) is out of touch or unavailable. This is a role where, when they have no current issues with their primary responsibility, they can proceed to work on the secondary.
+
+Third Responsibility: Like the secondary, it works the exact same, just a step down.
+
+Fourth Responsibility: The person should not switch their focus from any of their previous responsibilities to work on this specific chunk of the project. They can provide support when asked upon, however there are 2 people ahead of them when it comes to this specific chunk. Only help when desperately needed to preserve focus on the role that you have been given.
 
 ---
 
@@ -29,6 +37,7 @@ Have access to a dedicated analytics portal displaying sales metrics and trends.
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/960px-Typescript_logo_2020.svg.png" width="80" style="margin: 10px"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/500px-HTML5_logo_and_wordmark.svg.png" width="80" style="margin: 10px"/>
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tailwind_CSS_Logo.svg/1280px-Tailwind_CSS_Logo.svg.png" width="80" style="margin: 10px"/>
+  <img src="https://nehajain216.github.io/img/jdbc.png" width="80" style="margin: 10px"/>
 </div>
 
 ## Tech Stack
