@@ -30,8 +30,20 @@
 | | |
 |------|----------------------|
 | The second meeting | We would meet our product owner for the first time, we presented the technical stack that we had created in the first meeting to him and he pointed out our issues with the technical stack. He had told us that delegating one big chunk of the project to one person each will become overwhelming, and that we should all just work on it together, but give eachother smaller parts of the bigger picture, then justify why you have chosen the stack. He then gave us more feedback on our wireframes, and wiki that we had created, and had recommended us to read a lot of books of Don Norman and Jakob Nielsen on design. From this, we understood that using the books, we should design according to principles, and just incase it fails, we can fix it according to principles.He then showed us how to setup the wiki, document and put everything in the wiki and we can organise it later. What we had noted down from the way that our Product Owner presented the project to us, is that we should utilise the STAR interview technique when presenting on 11th May. We should present through explaining the situation and the task, then elaborating on our actions and what the result was and our reflection after the situation. | 
+
+---
+| | |
+|------|----------------------|
 | The third meeting | This was an online meeting that we decided to host using Microsoft Teams. We decided on our type of supermarket, and we picked a wholesale supermarket like Costco, so that we are able to sell a wider variety of goods of our choice. We picked on goods such as：【  Alcohol、Breakfast、 Cheese and diary、 Meat、 Organic Snacks、 Seafood、 Cleaning supplies、 Emergency kits and supplies、Health and personal care、 Laundry Detergent and supplies、 Papper and plastic product 】. And after the meeting, we conducted research on | 
+
+---
+| | |
+|------|----------------------|
 | The fourth meeting | We asked our Product Owner to be very firm and honest with us on what we need to improve, as he said that we were falling behind with our projects. He showed us an example of what we should have our projects looking like at this point, and it was evident to us that we had to work, he told us what the speed of the project should be, the main features and functions should be sorted before easter break and we should only be making minor adjustments after easter break. We should create our own branches for every change we are making in the project, and have a set amount of times to merge the branches. He advised that we merge branches once or twice a week. He then went in detail on how we should manage our branches. Git push to remote then merge to main (done by 1 person, with the permission of 2 others). We also had to start on our issues and actions, they are very important parts and key features to Git, and we were not utlising them at this current moment in time. And for our WIKI, the home message should have more and use correct terminology when referring to things inside the wiki. Everyone needed to create new issues and become a contributor in the project. | 
+
+---
+| | |
+|------|----------------------|
 | The fifth meeting | Based on the current work achievements, we have assigned primary and secondary responsibilities, and third and fourth responsibilities according to individual abilities and work enthusiasm. Because previously we needed to call others to comment and approve each merge pull request, we have decided to approve all requests uniformly on Wednesday. After discussion, we have set the time for the meeting next week on Tuesday because some team members have something to do on Wednesday. | 
 
 
