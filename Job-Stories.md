@@ -25,7 +25,12 @@
 
 ---
 
+## 【Fourth Week Story】
+| date | What happened |
+|------|----------------------|
+| March 17th | We decided on the Whtsapp through discussion to set a fixed time to merge all pull requests, which can greatly save our time because previously we needed others to comment first and then approve. In addition, we also filled in the main and secondary responsibilities of everyone on the Home page of the Wiki . ｜
+| March 20th | We have completed the shopping cart page in the supermarket. Here, you can see the items you have selected and increase or decrease their quantities. The checkout amount displayed will change each time you make a change. We plan to complete the initial development work based on this page. Besides, we also discussed the meeting time with the Product Owner next week. Since some team members have something to do on Wednesday, we have scheduled the meeting for Tuesday. ｜
 
-
+---
 
 
