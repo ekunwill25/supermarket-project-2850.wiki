@@ -1,7 +1,6 @@
 ---
 
 ## Meeting Time And Place
-| | |
 |------|----------------------|
 | The first meeting | February 23rd in Laidlaw |
 | The second meeting | February 27th in Bragg 2.03 |
@@ -22,7 +21,6 @@
 ---
 
 ## Detailed Meeting Content 
-| | | 
 |------|----------------------|
 | The first meeting | We decided to assigned roles based on our individual strengths and enthusiasm for the tasks. We decided to let Geoffrey work on the personas as we looked at his personas from the mini project that we had completed shortly prior to this project, and he seemed to have understood how to make a persona the best out of the 4 of us. William decided to do wireframes, just like Geoffrey, he had decided that his prior experience creating wireframes in the mini project would be helpful and he will transfer his skills to this projects wireframes. In her absence, we sent a message to Tanu about her handling the frontend partt of the project, and she enthusiastically agreed to take the role of frontend, since she knew what languages would be suitable for the frontend section of the project. The last role was databases, which was given to Geoffrey, we decided that he will work on researching the products and creating a database for the supermarket. William then took it upon himself to setup the repository on GitHub for our project, and invited us all as collaborators. The other roles included, jeffrey creating the sprint for us, William would test and record the sprint, Chen would document the findings of the sprint and Tanu would integrate the sprint into main, once testing and documentation is complete. We plan to have a deeper understanding of the project and obtain methods to improve work efficiency in the next meeting with the Product Owner. | 
 
