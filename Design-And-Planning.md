@@ -11,7 +11,7 @@
 
 
 ## Design of Tech Stack
-| Technical names |  |
+| Technical names | Justification |
 |------|----------------------|
 |  |  |
 |  |  |
