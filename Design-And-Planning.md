@@ -1,6 +1,7 @@
 ---
 
 ## Design of the Home page
+---
 | Section Name | Design rationale |
 |------|----------------------|
 | Project Overview | We designed this section to introduce the purpose and target audience of our project. It also explains that it has different uses for customers, warehouse staff and management teams. This can help users have a general understanding of our products. |
@@ -11,6 +12,7 @@
 
 
 ## Design of Tech Stack
+---
 | Technical names | Justification |
 |------|----------------------|
 | Kotlin | Kotlin was the primary language taught in this module for the year, meaning the whole team is already familiar with its syntax, reducing onboarding time and keeping the codebase consistent |
