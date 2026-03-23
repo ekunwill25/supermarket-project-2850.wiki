@@ -8,3 +8,15 @@
 | Tech Stack | This section is designed to showcase all the technologies we use and the purposes for which different technologies are applied. This can enable users to have a more intuitive understanding of our project and production process. |
 
 ---
+
+
+## Design of Tech Stack
+| Technical names |  |
+|------|----------------------|
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
