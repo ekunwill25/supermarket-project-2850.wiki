@@ -4,7 +4,7 @@
 | Section Name | Design rationale |
 |------|----------------------|
 | Project Overview | We designed this section to introduce the uses and target audience of our project. And it also explains that it has different uses for customers, warehouse staff and the management team. |
-|  |  |
+| Team Members | This section is designed to introduce the members of our group and showcase all the responsibilities each person is responsible for, while also explaining the differences between each responsibility. |
 |  |  |
 |  |  |
 |  |  |
