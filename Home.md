@@ -52,21 +52,6 @@ Fourth Responsibility: The person should not switch their focus from any of thei
 | Kotlin + JDBC| Backend database setting |Kotlin can create a modern, clean code, it is a more concise and safer version of Java. It can make the code finished in ffewer lines . And it also built-in features like null safety and better collections. JDBC is the official Java API for databases. It works with many databases like SQLite and MySQL. Which means my code is portable, I can switch databases without rewriting everything |
 | SQLite | Database storage | File-based and serverless, requiring no additional setup or configuration for smooth development |
 
-### Justification
-
-Kotlin: Kotlin was the primary language taught in this module for the year, meaning the whole team is already familiar with its syntax, reducing onboarding time and keeping the codebase consistent.
-
-Ktor: Ktor is Kotlin native and lightweight, making it ideal for building a focused REST API without the overhead of heavier frameworks like Spring, its clear documentation also makes it easier for the team to troubleshoot independently.
-
-React: React is the industry standard for building modern web interfaces, with a massive ecosystem of community support and libraries. Its architecture is particularly well suited to a supermarket platform, where you have multiple distinct user portals, such as customer, staff and warehouse worker that can each be built as reusable components, keeping the codebase modular and easier to divide across team members.
-
-TypeScript: In a group project where multiple people are working on the same codebase, TypeScript's static typing catches errors at compile time rather than at runtime, preventing a whole class of bugs before they reach the browser.A member of the group can look at a function signature and immediately understand what data it expects and returns, which significantly improves maintainability as the project grows.
-
-HTML: HTML is the foundational language of the web and an unavoidable part of any frontend project. It integrates seamlessly with React, meaning no additional tooling or abstraction is needed, including it explicitly signals that the team understands the full stack they are working with.
-
-Tailwind CSS: Tailwind's utility-first approach allows the group to style components directly in the markup without writing separate CSS files, which reduces context switching and keeps styles located with the components they affect. For a team project, this is important because it enforces visual consistency through defined design tokens, such as spacing, colour and typography, rather than relying on each person having the same CSS conventions.
-
-JDBC + SQLite: JDBC provides a standardised API for connecting the Kotlin backend to the SQLite database, acting as the bridge between the Ktor REST API and the data layer. Any team member can clone the repo and run the project immediately without configuring a database server, this makes JDBC + SQLite a pragmatic choice for a project where development speed and ease of collaboration are prioritised.
 
 ---
 
