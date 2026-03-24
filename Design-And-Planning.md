@@ -1,7 +1,7 @@
 ---
-### 【Design thought】
+## 【Design thought】
 ---
-## Design of the Home page
+### Design of the Home page
 ---
 | Section Name | Design rationale |
 |------|----------------------|
@@ -12,7 +12,7 @@
 ---
 
 
-## Design of Tech Stack
+### Design of Tech Stack
 ---
 | Technical names | Justification |
 |------|----------------------|
@@ -27,9 +27,9 @@
 
 ---
 
-### 【Weekly planning and execution】
+## 【Weekly planning and execution】
 ---
-## Week1
+### Week1
 | date | What happened |
 |------|----------------------|
 | February 23rd | Emails were sent out in the first week to introduce ourselves to eachother and learn about the members of the group.After learning about the group members, we quickly created a group on WhatsApp and decided online on a meeting time with the Product Owner, as well as decided to hold a brief offline meeting on the 23rd at Laidlaw to allocate tasks and prepare for the meeting with the Product Owner. |
@@ -38,7 +38,7 @@
 
 ---
 
-## Week2
+### Week2
 | date | What happened |
 |------|----------------------|
 | March 8th | This week we read a large number of books by Dom Norman and Jakob Nielsen, and used the knowledge we learned to refine and improve our framework and pages. In addition, we browsed many supermarket websites to select products suitable for our project.On Thursday, we discussed the issue of personnel rotation through an online meeting. Finally, we decided to carry out the personnel rotation in a clockwise direction. 
@@ -47,7 +47,7 @@
 
 ---
 
-## Week3
+### Week3
 | date | What happened |
 |------|----------------------|
 | March 11th | After the meeting, a research document was created, which contained sample products of the first two parts that we decided to study as a group first. We start with groceries and make sure to add 7 to 10 products in each subcategory. The second draft of the wireframe was completed in the evening. It includes the visual effects of the five front-end pages that we will work on for our project. The wireframes were created on figma because we found that it was easier to create high-quality wireframes using pages that support their creation rather than drawing them on pen and paper. The concept of the wireframe remains consistent with the original draft.|
@@ -56,7 +56,7 @@
 
 ---
 
-## Week4
+### Week4
 | date | What happened |
 |------|----------------------|
 | March 17th | We decided on the Whtsapp through discussion to set a fixed time to merge all pull requests, which can greatly save our time because previously we needed others to comment first and then approve. In addition, we also filled in the main and secondary responsibilities of everyone on the Home page of the Wiki . ｜
