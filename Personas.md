@@ -21,9 +21,6 @@ Choose a convenient delivery slot
 
 Track the status of his order 
 
-### Success looks like
-Dave can place an order within a few minutes and receives accurate updates about delivery and any substitutions. 
-
 ### Constraints & Non-Goals 
 
 Dave has limited time to shop online 
@@ -57,6 +54,9 @@ Delivery fees or minimum spend only shown at the final step
 
 Slow loading pages, especially during peak evening hours
 
+### Success looks like
+Dave can place an order within a few minutes and receives accurate updates about delivery and any substitutions. 
+
 ## Persona 2 – Warehouse Worker 
 ### Name
 Sarah 
@@ -76,9 +76,6 @@ Locate items efficiently within the warehouse
 Mark items as picked, substituted, or unavailable 
 
 Ensure stock levels update correctly 
-
-### Success looks like
-Sarah can pick orders quickly without errors, and the system automatically updates stock and order information. 
 
 ### Constraints & Non-Goals 
 
@@ -104,6 +101,9 @@ Difficulty reporting substitutions or missing items
 
 Systems that lag or slow down while picking orders 
 
+### Success looks like
+Sarah can pick orders quickly without errors, and the system automatically updates stock and order information. 
+
 ## Persona 3 – Management / Marketing 
 ### Name
 Emma 
@@ -123,9 +123,6 @@ Identify best-selling and trending products
 Analyse sales by category 
 
 Export reports to review business performance 
-
-### Success looks like
-Emma can quickly access clear sales metrics and use the data to make informed marketing decisions and plan promotions. 
 
 ### Constraints & Non-Goals 
 
@@ -150,3 +147,6 @@ Lack of clear visual reports or dashboards
 Data that is difficult to filter or export 
 
 Delays in accessing updated sales information 
+
+### Success looks like
+Emma can quickly access clear sales metrics and use the data to make informed marketing decisions and plan promotions. 
