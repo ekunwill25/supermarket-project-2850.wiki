@@ -48,6 +48,15 @@ Difficulty finding regular or commonly purchased items
 
 Lack of clear updates about delivery time 
 
+### Pain-Points
+Search doesn’t return relevant items or shows unrelated products
+
+Missing details like size, ingredients, or price per unit
+
+Delivery fees or minimum spend only shown at the final step
+
+Slow loading pages, especially during peak evening hours
+
 ## Persona 2 – Warehouse Worker 
 ### Name
 Sarah 
