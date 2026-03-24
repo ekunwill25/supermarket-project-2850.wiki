@@ -1,5 +1,5 @@
 ---
-# Design thought
+# 【Design thought】
 ---
 ## Design of the Home page
 ---
@@ -26,6 +26,10 @@
 
 
 ---
+
+# 【Weekly planning and execution】
+---
+## 
 
 
 
