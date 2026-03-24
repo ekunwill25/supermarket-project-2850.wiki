@@ -1,6 +1,6 @@
 ---
-#Design thought
----
+# Design thought
+
 ## Design of the Home page
 ---
 | Section Name | Design rationale |
@@ -27,8 +27,8 @@
 
 ---
 
-#Weekly planning and execution
----
+# Weekly planning and execution
+
 ## Week1
 | date | What happened |
 |------|----------------------|
