@@ -2,7 +2,7 @@
 
 This document explains the rationale behind the entity design of the supermarket web application database. For each entity, it covers: why the entity exists, how it was modelled, the relationships it participates in, and an explanation of its primary and foreign keys.
 
-# . Entity Justifications
+# • Entity Justifications
 
 This part of the document will explain the rational behind the entity design for the supermarket web application database. For each entity, it will cover; why the entity exists, how the entity was modelled, the relationships with the entity, its usage of primary and secondary keys.
 
