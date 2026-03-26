@@ -9,6 +9,9 @@ The reality is that the checkout process is slow or complicated, and I have diff
 
 
 ## Sarah
+As a warehouse picker in a supermarket, I am responsible for countless online orders every day. For me, the most painful part of my job is when I work in a fast-paced warehouse environment, often having to move between shelves while using my mobile phone to handle orders. 
+
+I hope to be able to quickly access a clear and orderly picking list and directly see the inventory information of the target goods. In this way, I can easily mark the goods as picked, replaced or out of stock in real time. Because it takes me a lot of time to find the location of the goods every time, I want the system to directly display the specific location of the goods, so that I don't have to waste time on the shelves. Perhaps these functions can help me get off work earlier!
 
 ## Emma
 
