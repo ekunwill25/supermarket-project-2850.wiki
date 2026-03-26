@@ -13,7 +13,7 @@ As a warehouse picker, my daily work involves shuttling among the busy shelves a
 
  The first point: The warehouse is a very fast-paced place. However, each picking order seems very complicated, which makes it difficult for me to quickly capture the customers' demands. Second point: Because after I see the goods on the order, I need to first find the location of the goods and then check if there is any inventory. To be honest, this really wears me out because I have to spend a lot of time looking for it among countless items, and sometimes the lack of inventory wastes my time.
 
- I really hope to improve these problems and let me breathe!
+I really hope these problems can be improved as soon as possible， because every time work let me feel can't breathe！
 ## Emma
 
 ----
