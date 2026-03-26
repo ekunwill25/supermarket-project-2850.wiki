@@ -40,6 +40,13 @@ As a staff member of a supermarket warehouse, I am responsible for countless onl
 I hope to be able to quickly access a clear and orderly picking list and directly see the inventory information of the target goods. In this way, I can easily mark the goods as picked, replaced or out of stock in real time. Because it takes me a lot of time to find the location of the goods every time, I want the system to directly display the specific location of the goods, so that I don't have to waste time on the shelves. Perhaps these functions can help me get off work earlier!
 
 ## Emma
+As a member of the marketing and management team, I have some practical suggestions to improve my work efficiency.
+
+First of all, I hope to be able to quickly identify trends, best-selling products and performance in various categories, and obtain clear, up-to-date reports and visual summaries, so that I can make informed strategic decisions, formulate effective promotion plans and improve overall business performance without spending too much time analyzing complex or unclear data.
+
+The second suggestion is I hope the system can offer an interactive dashboard with clear data visualization, allowing me to filter and analyze sales data by product, category and time period, highlight trends and the best-performing products, and easily export reports in standard format while ensuring the data is up-to-date and accurate, so that I can efficiently analyze business performance and identify promotional opportunities. Make wise decisions and convey your insights clearly to stakeholders.
+
+ I believe these suggestions can bring great help to the supermarket.
 
 ---
 
