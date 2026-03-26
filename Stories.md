@@ -20,7 +20,7 @@ I really hope these problems can be improved as soon as possible， because ever
 ## Emma
 As a marketing manager, some people might envy my job, but what they don't know is that it's not an easy job. In order to improve the overall business performance of the supermarket, I have to work overtime almost every day.
 
- The most difficult task is that when I am preparing to launch a promotion, I need to find the best-selling products of each day, calculate their trends, and finally list a clear data chart. To complete this task, I have to combine market analysis with a large amount of complex data. In addition, when I want to make a decision based on the sales situation of various products, I have to spend a lot of time investigating different goods one by one, which greatly affects my ability to make the right decision.
+The most difficult task is that when I am preparing to launch a promotion, I need to find the best-selling products of each day, calculate their trends, and finally list a clear data chart. To complete this task, I have to combine market analysis with a large amount of complex data. In addition, when I want to make a decision based on the sales situation of various products, I have to spend a lot of time investigating different goods one by one, which greatly affects my ability to make the right decision.
 
 For enhance the supermarket's performance and also to make my work a bit easier, I suggest improving these issues as soon as possible.
 
