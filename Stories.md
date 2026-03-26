@@ -7,14 +7,19 @@ Because time, attention and patience are all limited, I hope to be able to quick
 
 The reality is that the checkout process is slow or complicated, and I have difficulty finding the items I frequently use or buy. In addition, the page always loads more slowly during the evening rush hour. This really greatly affected my mood!
 
-
+---
 ## Sarah
 As a warehouse picker, my daily work involves shuttling among the busy shelves and handling various orders with my mobile phone. Because of many problems encountered at work, I am very tired every day after work.
 
  The first point: The warehouse is a very fast-paced place. However, each picking order seems very complicated, which makes it difficult for me to quickly capture the customers' demands. Second point: Because after I see the goods on the order, I need to first find the location of the goods and then check if there is any inventory. To be honest, this really wears me out because I have to spend a lot of time looking for it among countless items, and sometimes the lack of inventory wastes my time.
 
 I really hope these problems can be improved as soon as possible， because every time work let me feel can't breathe！
+
+---
 ## Emma
+As a marketing manager, some people might envy my job, but what they don't know is that it's not an easy job. In order to improve the overall business performance of the supermarket, I have to work overtime almost every day.
+
+ The most difficult task is that when I am preparing to launch a promotion, I need to find the best-selling products of each day, calculate their trends, and finally list a clear data chart. To complete this task, I have to combine market analysis with a large amount of complex data. In addition, when I want to make a decision based on the sales situation of various products, I have to spend a lot of time investigating different goods one by one, which greatly affects my ability to make the right decision. To enhance the supermarket's performance and also to make my work a bit easier, I suggest improving these issues as soon as possible.
 
 ----
 
