@@ -17,6 +17,9 @@ The reality is that the checkout process is slow or complicated, and I have diff
 # User Stories
 
 ## Dave
+As a busy supermarket customer with limited time, I often use my mobile device to shop online after work.
+ In order for me to have more leisure time, I hope the system can provide fast, accurate and relevant search results, and have filtering and suggestion functions as well as the ability to quickly access frequently used products and previously ordered items. This can help me quickly find the goods I want.
+ Meanwhile, I hope the website can display the real-time inventory situation. Present complete, clear and consistent product information (including size, ingredients and unit price) so that I can make a wise and confident purchasing decision, and also avoid unexpected situations such as out-of-stock or hidden costs. In addition, I sincerely suggest that the system can optimize the network speed so that I won't experience lag during the evening rush hour.
 
 ## Sarah
 
