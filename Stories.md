@@ -46,7 +46,7 @@ First of all, I hope to be able to quickly identify trends, best-selling product
 
 The second suggestion is I hope the system can offer an interactive dashboard with clear data visualization, allowing me to filter and analyze sales data by product, category and time period, highlight trends and the best-performing products, and easily export reports in standard format while ensuring the data is up-to-date and accurate, so that I can efficiently analyze business performance and identify promotional opportunities. Make wise decisions and convey your insights clearly to stakeholders.
 
- I believe these suggestions can bring great help to the supermarket.
+I believe these suggestions can bring great help to the supermarket.
 
 ---
 
