@@ -96,9 +96,9 @@ contribute to and comment on designs simultaneously without version conflicts.
 
 | Portal | Wireframe link | Status |
 |---|---|---|
-| Customer Portal | [View in Figma](#) | ✅ Complete |
-| Warehouse Portal | [View in Figma](#) | ✅ Complete |
-| Management Portal | [View in Figma](#) | ✅ Complete |
+| Customer Portal | [View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fcustomer) | ✅ Complete |
+| Warehouse Portal | [View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fwarehouse) | ✅ Complete |
+| Management Portal | [View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fmanagement) | ✅ Complete |
 
 > Replace the `#` links above with your actual Figma URLs.
 
