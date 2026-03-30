@@ -44,19 +44,25 @@ She does not need access to business analytics or system management tools
 Difficulty quickly finding commonly purchased items
 
 Too many irrelevant search results
+
 ---
+
 🔴 Order & Availability Issues
 
 Items becoming unavailable after being added to the basket
 
 Poor or unclear substitution options
+
 ---
+
 🔴 Performance Issues
 
 Slow loading pages, especially on mobile
 
 Lag when updating the basket
+
 ---
+
 🔴 Delivery Issues
 
 Unclear delivery time windows
