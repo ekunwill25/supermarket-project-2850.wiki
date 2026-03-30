@@ -44,7 +44,7 @@ Nami is not interested in warehouse or logistics processes
 
 She does not need access to business analytics or system management tools
 
-### Pain-Points
+### 😣 Pain-Points
 
 ---
 
@@ -132,7 +132,7 @@ He is not responsible for picking goods, so there is no need to worry about inve
 
 ---
 
-### 😣Pain-Points
+### 😣 Pain-Points
 
 🔴 Navigation & Scheduling Issues
 
