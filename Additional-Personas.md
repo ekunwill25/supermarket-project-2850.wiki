@@ -31,6 +31,7 @@ Asen often has to go to work and take care of children at the same time, so it's
 She needs to deliver the goods to her door within the stipulated time because most of the time there is no one at home.
 
 She prefers simple and fast interactions rather than browsing
+---
 
 ### Non-Goals
 
