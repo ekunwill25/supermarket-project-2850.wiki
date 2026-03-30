@@ -1,49 +1,39 @@
 ##  No.1
 
 ### Name
+
 Asen 
 
 ### Role
-Supermarket Customer 
+Very busy single mother
 
 ### Context & Role 
-
-Dave is a full-time office worker who prefers ordering groceries online rather than visiting a physical supermarket. He typically shops using his phone or laptop in the evening after work. Dave uses the platform to browse products, add items to his basket, and schedule deliveries. 
+Asen is a working mother. To take care of her children, she often buys groceries online after work. She usually places orders on her mobile phone during the day or at night while also handling household chores.She used this platform to quickly find daily necessities, reorder frequently used items and arrange for door-to-door delivery.
 
 ### Goals & Success 
 
-Quickly find the groceries he needs 
+Find family essentials (e.g., fresh food, household items) easily
 
-Easily add and remove items from his basket 
+Quickly find the items you have ordered multiple times before
 
-Complete checkout smoothly 
+Stay within a weekly
 
-Choose a convenient delivery slot 
+Choose reliable and flexible delivery times
 
-Track the status of his order 
+Ensure all items in the order are available or properly substituted
 
 ### Constraints & Non-Goals 
 
-Dave has limited time to shop online 
+Asen often has to go to work and take care of children at the same time, so it's hard for her to concentrate.
 
-He may be using a mobile device with a smaller screen 
+She needs to deliver the goods to her door within the stipulated time because most of the time there is no one at home.
 
-He does not want to manually search through hundreds of products 
+She prefers simple and fast interactions rather than browsing
 
 ### Non-Goals
 
-Dave is not interested in managing stock or warehouse operations 
+Asen is not interested in warehouse or logistics processes
 
-He does not need access to business analytics or management tools 
-
-Pain Points 
-
-Items showing as available but later being out of stock 
-
-Slow or complicated checkout processes 
-
-Difficulty finding regular or commonly purchased items 
-
-Lack of clear updates about delivery time 
+She does not need access to business analytics or system management tools
 
 ### Pain-Points
