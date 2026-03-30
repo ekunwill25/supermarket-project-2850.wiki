@@ -22,7 +22,7 @@ Choose reliable and flexible delivery times
 
 Ensure all items in the order are available or properly substituted
 
-### Constraints & Non-Goals 
+### Constraints 
 
 Asen often has to go to work and take care of children at the same time, so it's hard for her to concentrate.
 
