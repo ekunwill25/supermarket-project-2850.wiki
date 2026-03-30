@@ -25,7 +25,7 @@ Ensure all items in the order are available or properly substituted
 
 ---
 ### Constraints & Non-Goals 
-
+---
 Asen often has to go to work and take care of children at the same time, so it's hard for her to concentrate.
 
 She needs to deliver the goods to her door within the stipulated time because most of the time there is no one at home.
