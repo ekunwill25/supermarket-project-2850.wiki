@@ -37,3 +37,33 @@ Asen is not interested in warehouse or logistics processes
 She does not need access to business analytics or system management tools
 
 ### Pain-Points
+
+🔴 Shopping Experience Issues
+
+Difficulty quickly finding commonly purchased items
+
+Too many irrelevant search results
+
+🔴 Order & Availability Issues
+
+Items becoming unavailable after being added to the basket
+
+Poor or unclear substitution options
+
+🔴 Checkout Problems
+
+Complicated or time-consuming checkout process
+
+Hidden delivery fees or minimum spend requirements
+
+🔴 Performance Issues
+
+Slow loading pages, especially on mobile
+
+Lag when updating the basket
+
+🔴 Delivery Issues
+
+Unclear delivery time windows
+
+Lack of real-time updates on order status
