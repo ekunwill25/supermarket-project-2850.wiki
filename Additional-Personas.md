@@ -62,3 +62,34 @@ Lag when updating the basket
 Unclear delivery time windows
 
 Lack of real-time updates on order status
+
+-----
+
+##  No.2
+
+### Name
+
+
+
+### Role
+
+
+
+### Context & Role 
+
+
+
+### Goals & Success 
+
+
+
+### Constraints 
+
+
+
+
+### Non-Goals
+
+
+
+### Pain-Points
