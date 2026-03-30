@@ -44,9 +44,9 @@ Nami is not interested in warehouse or logistics processes
 
 She does not need access to business analytics or system management tools
 
-### 😣 Pain-Points
-
 ---
+
+### 😣 Pain-Points
 
 🔴 Shopping Experience Issues
 
