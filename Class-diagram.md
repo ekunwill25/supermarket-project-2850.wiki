@@ -49,4 +49,5 @@ This is a product developed for supermarket pickers. Pickers can find the locati
 ### Physical display
 
 ---
+![2951775348196_ pic](https://github.com/user-attachments/assets/3f6f3ebc-7396-4a53-8aed-ba978395508c)
 
