@@ -62,6 +62,17 @@
 | March 17th | We decided on the Whtsapp through discussion to set a fixed time to merge all pull requests, which can greatly save our time because previously we needed others to comment first and then approve. In addition, we also filled in the main and secondary responsibilities of everyone on the Home page of the Wiki . ｜
 | March 20th | We have completed the shopping cart page in the supermarket. Here, you can see the items you have selected and increase or decrease their quantities. The checkout amount displayed will change each time you make a change. We plan to complete the initial development work based on this page. Besides, we also discussed the meeting time with the Product Owner next week. Since some team members have something to do on Wednesday, we have scheduled the meeting for Tuesday. ｜
 
+
+## Week 5
+
+## Week 5
+
+| Date | What happened |
+|------|---------------|
+| March 22nd | Established frontend structure for all portals starting with a shared landing page. Justification: Building foundations first ensures a consistent visual baseline and design language across teams. Used large clickable cards for portal selection. Justification: Follows Nielsen’s affordance heuristic to make interactive elements obvious and accessible, particularly for mobile users. Developed the customer home page with a green hero banner. Justification: Aligns with Don Norman’s principle of visibility to highlight primary actions. Integrated category grids and curated sections. Justification: Reduces cognitive load and assists users seeking quick discovery over deep browsing. Added a persistent sidebar for filtering. Justification: Maintains user control and freedom by keeping toggles visible during scrolling. |
+| March 26th | Built basket, checkout, and orders pages. Used a two,column layout for the basket. Justification: Matches established mental models from major e,commerce sites. Implemented a sticky order summary with transparent VAT breakdowns. Justification: Prevents cart abandonment by avoiding "hidden cost" surprises at checkout. Structured checkout into three chunked sections. Justification: Reduces perceived complexity and guides users through a logical sequence. Employed progressive disclosure for payment fields and inline validation. Justification: Minimizes visual clutter and helps users recover from errors instantly. Added colour,coded status pills and a reorder button to the orders page. Justification: Leverages recognition over recall for faster status scanning and repeat purchases. |
+| March 27th | Finalized customer portal and began backend integration. Implemented role,based redirection and demo login buttons. For testing purposes, we did this because it improves efficiency of use by removing repetitive steps and simplifying testing. Added password toggles and "remember me" functionality. Justification: Balances security with mobile usability. Replaced hardcoded data with fetch() calls to the Spring Boot backend, including try/catch blocks. Justification: Ensures the frontend fails gracefully and allows independent development. Configured CorsConfig.kt and structured the SQLite database. We did this because, it resolves browser security blocks and establishes the core entity relationship model. Seeded the database via data.sql. This is because it provides a functional system immediately upon launch without manual setup. |
+
 ---
 
 
