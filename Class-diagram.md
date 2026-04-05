@@ -40,11 +40,11 @@ On the right is the order summary, where you can see the total price of the good
 
 ---
 
-##  
+##  Picking System
 
 ### Function
 
-
+This is a product developed for supermarket pickers. Pickers can find the location and inventory quantity of the product by scanning the barcode of the product or entering the product number.
 
 ### Physical display
 
