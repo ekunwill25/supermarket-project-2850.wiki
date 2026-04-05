@@ -47,7 +47,10 @@ On the right is the order summary, where you can see the total price of the good
 This is a product developed for supermarket pickers. Pickers can find the location and inventory quantity of the product by scanning the barcode of the product or entering the product number.
 
 ### Physical display
-
----
 ![2951775348196_ pic](https://github.com/user-attachments/assets/3f6f3ebc-7396-4a53-8aed-ba978395508c)
 
+---
+
+##  
+
+### 
