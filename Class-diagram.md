@@ -12,7 +12,7 @@ You can click the arrow below each portal to use it directly.
 
 ---
 
-##  User page
+##  User Page
 
 ### Function
 
@@ -27,13 +27,16 @@ In addition, the page also displays the most popular product categories at prese
 
 ---
 
-##  
+##  Shopping Cart
 
 ### Function
 
+This is the page that the user sees when checking out. It shows each item selected by the user, as well as the quantity and total price of each item.
 
+On the right is the order summary, where you can see the total price of the goods, VAT, discounts and delivery fees. In addition, you can choose whether to use the discount or not.
 
 ### Physical display
+![2911775348070_ pic](https://github.com/user-attachments/assets/f2bd10cd-2344-48ee-b02f-a62c05ca1be9)
 
 ---
 
