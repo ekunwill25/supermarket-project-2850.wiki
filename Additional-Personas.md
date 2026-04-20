@@ -150,6 +150,6 @@ Delays in updating delivery information
 
 Customers not available at delivery time
 
-Lack of clear instructions for handling failed deliveries
+Lack of clear instructions for handling failed deliveries.
 
 ----
