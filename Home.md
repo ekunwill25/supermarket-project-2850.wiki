@@ -41,17 +41,19 @@ Fourth Responsibility: The person should not switch their focus from any of thei
   <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/SQLite370.svg/500px-SQLite370.svg.png" width=80 style="margin: 10px"/>
 </div>
 
-## Tech Stack
+---
 
+## Tech Stack
+ 
 | Technology | Purpose | Reason |
 | --- | --- | --- |
-| Kotlin + Ktor | Backend REST API | Aligns with module Kotlin standards; lightweight and well-documented |
-|React | Frontend UI framework | Industry-standard; component-based architecture suits multiple user portals |
-| TypeScript | Frontend type safety | Superset of JavaScript that catches errors at compile time; improves code reliability and maintainability in larger team projects |
-|  HTML | Frontend markup structure | Standard language for structuring web content; works seamlessly with React components |
-| Bootstrap | Styling and UI components | Provides a consistent, responsive design system with pre-built components; recommended by the module supervisor and reduces the need to write custom CSS from scratch |
-| Kotlin + JDBC | Backend database layer | Kotlin is concise and type-safe; JDBC is the standard Java API for database connectivity and works with SQLite without requiring a separate server process |
-| SQLite | Database storage | File-based and serverless, requiring no additional setup or configuration for smooth development |
+| Kotlin + Spring Boot | Backend REST API | Switched from Ktor to Spring Boot for better JPA and database integration support |
+| HTML | Frontend markup | Standard language for structuring web content across all three portals |
+| Bootstrap 5 | Styling and UI components | Replaced Tailwind CSS following supervisor recommendation — provides pre-built responsive components suited to a group project with varied CSS experience |
+| JavaScript | Frontend interactivity | Handles dynamic rendering, basket management, fetch API calls and form validation |
+| Spring Data JPA | ORM layer | Maps Kotlin data classes to database tables — cleaner than raw JDBC for a Spring Boot project |
+| H2 (in-memory) | Database storage | File-based and serverless — no installation required, seeded automatically from data.sql on startup |
+
 
 
 ---
