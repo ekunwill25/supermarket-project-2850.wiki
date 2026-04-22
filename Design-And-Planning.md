@@ -27,6 +27,16 @@
 
 ---
 
+## Design of Database
+---
+| Section Name | Design rationale |
+|------|----------------------|
+| Database Design| This section explains how the database schema was structured, including entities, relationships, and normalization decisions. It ensures data consistency and supports system scalability.|
+| API Design | This section describes the API endpoints provided by the backend and explains how they are used by the frontend to retrieve and manage data.|
+| Data Seeding | This section explains how initial data was inserted using SQL scripts, allowing the system to be tested with supermarket data. |
+
+---
+
 # Weekly planning and execution
 
 ## Week1
