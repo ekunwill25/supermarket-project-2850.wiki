@@ -119,16 +119,16 @@ When I'm busy with work and taking care of my children and need to order groceri
 
 ## Jojo — A delivery driver
 
-**Why this persona was chosen :** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
+**Why this persona was chosen :** Jojo represents the core of platform operation and directly affects customer satisfaction. Drivers like Jojo determine whether the service is successfully completed. Designing for Jojo can ensure that the platform not only sells effectively but also fulfills its promises, reducing delivery failures, delays and operational costs.
 
 **Job Story :**
-When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
+When I use a mobile device to deliver multiple orders on the road, I hope to be able to quickly check my schedule, select the most efficient and correct route, and update the delivery status in the least amount of time so that I can complete all deliveries on time and handle problems smoothly. When my delivery fails, I hope to receive a timely notification.
 
-**Situation:** Planning a promotion or reviewing weekly business performance
+**Situation:** On the move throughout the day, relying on a mobile device for navigation, scheduling, and real-time updates — often under time pressure and variable network conditions
 
-**Motivation:** Quickly identify best-performing products and trends without manual data compilation
+**Motivation:** Complete deliveries efficiently, stay on schedule, and minimise complications such as delays or failed drop-offs
 
-**Outcome:** Informed decisions made faster, promotions targeted at the right products, reports ready to share with stakeholders
+**Outcome:** Deliveries are completed on time with accurate status updates, navigation is smooth, and any delivery issues are handled quickly and clearly
 
 **Success looks like (after pain points are resolved) :**
 - Emma opens the dashboard and immediately sees today's top-selling products by category
