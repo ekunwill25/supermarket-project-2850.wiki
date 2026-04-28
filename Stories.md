@@ -6,10 +6,6 @@
 
 ## Dave — Busy Office Worker
 
-**Linked persona:** [Persona 1 – Customer (Dave)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)
-**Linked user story:** [User Story 1 – Dave](#dave--customer-portal) (see below)
-
-**System usage:** Customer e-commerce portal (mobile)
 
 **Why this persona was chosen:** Dave represents the majority of FreshMart's customer base — people who shop online out of convenience rather than preference. His pain points around slow checkouts and hard-to-find items are widely shared and directly map to core e-commerce problems the system must solve.
 
