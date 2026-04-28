@@ -103,22 +103,22 @@ When I'm busy with work and taking care of my children and need to order groceri
 **Outcome:** Order is placed efficiently, items are available (or sensibly substituted), and delivery arrives at a convenient and reliable time
 
 **Success looks like (after pain points are resolved) :**
-- Emma opens the dashboard and immediately sees today's top-selling products by category
-- She can filter by date range, category, and product in under 3 clicks
-- Trends are visualised as charts — no manual calculation required
-- Reports can be exported in CSV or PDF format in one click
-
+- The search results are highly relevant and give priority to items purchased recently
+- She can see the inventory status of the goods. If they are out of stock, the relevant goods will be displayed
+- The delivery time is accurate to ensure that someone signs for it immediately
 
 **Core tasks :**
-1. View sales metrics dashboard (daily, weekly, monthly)
-2. Filter data by product, category, and time period
-3. Identify trending and best-selling products
-4. Export reports in standard format (CSV/PDF)
-5. Monitor category performance over time
+
+1. Search for or quickly reorder household essentials
+2. View product details including price, availability, and substitution options
+3. Review basket with clear stock status and substitutions
+4. Select a suitable delivery time slot
+5. Track order status and receive delivery updates
 
 ---
 
 ## Jojo — A delivery driver
+
 **Why this persona was chosen :** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
 **Job Story :**
