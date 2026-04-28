@@ -237,3 +237,41 @@ Format: **As a [user], I want to [action], so that [benefit]**
 - [ ] Data can be filtered by product, category, and date range
 - [ ] Trends are displayed as line or bar charts — not raw data tables
 - [ ] Reports can be exported as CSV or PDF in one click
+
+---
+
+## Nami — A busy single mother
+
+**User Stories:**
+
+- As a customer, I want to search for products and see relevant results instantly, so that I can find what I need without browsing through irrelevant items.
+- As a customer, I want to see a list of my previously ordered products on my home screen, so that I can quickly reorder without searching from scratch.
+- As a customer, I want to see stock availability and delivery estimates on each product page, so that I can make a confident purchasing decision before adding to my basket.
+- As a customer, I want to complete checkout in three steps or fewer with no hidden costs, so that I can place my order quickly without unexpected surprises at the end.
+- As a customer, I want the app to load within 2 seconds on mobile, so that I am not frustrated by slow performance during peak evening hours.
+
+**Acceptance criteria:**
+- [ ] Search returns relevant results within the top 5 shown
+- [ ] Previously ordered items are accessible from the home screen
+- [ ] Stock status and delivery estimate are visible on the product page
+- [ ] Checkout completes in 3 steps or fewer with no costs introduced after the basket stage
+- [ ] Pages load within 2 seconds on a standard mobile connection
+
+---
+
+## Jojo — A delivery driver
+
+**User Stories:**
+
+- As a customer, I want to search for products and see relevant results instantly, so that I can find what I need without browsing through irrelevant items.
+- As a customer, I want to see a list of my previously ordered products on my home screen, so that I can quickly reorder without searching from scratch.
+- As a customer, I want to see stock availability and delivery estimates on each product page, so that I can make a confident purchasing decision before adding to my basket.
+- As a customer, I want to complete checkout in three steps or fewer with no hidden costs, so that I can place my order quickly without unexpected surprises at the end.
+- As a customer, I want the app to load within 2 seconds on mobile, so that I am not frustrated by slow performance during peak evening hours.
+
+**Acceptance criteria:**
+- [ ] Search returns relevant results within the top 5 shown
+- [ ] Previously ordered items are accessible from the home screen
+- [ ] Stock status and delivery estimate are visible on the product page
+- [ ] Checkout completes in 3 steps or fewer with no costs introduced after the basket stage
+- [ ] Pages load within 2 seconds on a standard mobile connection
