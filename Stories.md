@@ -38,11 +38,6 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 
 ## Sarah — Warehouse Picker
 
-**Linked persona:** [Persona 2 – Warehouse Worker (Sarah)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)
-**Linked user story:** [User Story 2 – Sarah](#sarah--warehouse-portal) (see below)
-
-**System usage:** Warehouse portal (mobile/tablet)
-
 **Why this persona was chosen:** Sarah represents internal operational users whose efficiency directly affects customer satisfaction. Picking errors and delays caused by poor tooling lead to late or incorrect deliveries — making her experience critical to the system's overall quality.
 
 **Pain points:**
@@ -66,9 +61,6 @@ When I begin a new picking order at the start of my shift, I want to see a clear
 - She can mark an item as picked, substituted, or out-of-stock in one tap
 - Completed orders are automatically submitted without a separate step
 
-**Research supporting this persona:**
-- Warehouse management research shows that location-guided picking reduces picking time by up to 40% compared to paper or unstructured digital lists
-- Mobile UX studies show that tasks requiring more than 3 taps in a warehouse environment are frequently abandoned or delayed
 
 **Core tasks:**
 1. View assigned picking list for the current shift
