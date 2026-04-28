@@ -234,11 +234,12 @@ Format: **As a [user], I want to [action], so that [benefit]**
 
 **User Stories:**
 
-- As a customer, I want to search for products and see relevant results instantly, so that I can find what I need without browsing through irrelevant items.
-- As a customer, I want to see a list of my previously ordered products on my home screen, so that I can quickly reorder without searching from scratch.
-- As a customer, I want to see stock availability and delivery estimates on each product page, so that I can make a confident purchasing decision before adding to my basket.
-- As a customer, I want to complete checkout in three steps or fewer with no hidden costs, so that I can place my order quickly without unexpected surprises at the end.
-- As a customer, I want the app to load within 2 seconds on mobile, so that I am not frustrated by slow performance during peak evening hours.
+- As a delivery driver, I want to view my delivery schedule and assigned orders in one place, so that I can understand my workload and plan my day efficiently.
+- As a delivery driver, I want optimised navigation routes for all deliveries, so that I can reach customer locations quickly and reduce travel time.
+- As a delivery driver, I want to see accurate customer locations and instructions, so that I can find addresses بسهولة and avoid delays.
+- As a delivery driver, I want to update delivery status in just a few taps, so that I can keep the system updated without slowing down my workflow.
+- As a delivery driver, I want the app to function even with poor network connectivity, so that I can continue deliveries without interruptions.
+- As a delivery driver, I want clear guidance when a delivery fails (e.g., customer not at home), so that I know the correct next steps without confusion.
 
 **Acceptance criteria:**
 - [ ] Search returns relevant results within the top 5 shown
