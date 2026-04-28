@@ -93,10 +93,10 @@ When I am preparing a promotional campaign and need to identify which products t
 
 ## Nami — A busy single mother
 
-**Why this persona was chosen :** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
+**Why this persona was chosen :** Nami was chosen because she represents many people who shop under high pressure, and they usually shop not for enjoyment but to take care of their families.
 
 **Job Story :**
-When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
+When I'm busy with work and taking care of my children and need to order groceries on my mobile phone, I hope to be able to quickly find essential and frequently used items and complete the orders as easily as possible to ensure that I can focus most of my attention on my family.
 
 **Situation:** Planning a promotion or reviewing weekly business performance
 
