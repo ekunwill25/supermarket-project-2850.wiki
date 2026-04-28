@@ -124,25 +124,25 @@ When I'm busy with work and taking care of my children and need to order groceri
 **Job Story :**
 When I use a mobile device to deliver multiple orders on the road, I hope to be able to quickly check my schedule, select the most efficient and correct route, and update the delivery status in the least amount of time so that I can complete all deliveries on time and handle problems smoothly. When my delivery fails, I hope to receive a timely notification.
 
-**Situation:** On the move throughout the day, relying on a mobile device for navigation, scheduling, and real-time updates — often under time pressure and variable network conditions
+**Situation :** On the move throughout the day, relying on a mobile device for navigation, scheduling, and real-time updates — often under time pressure and variable network conditions
 
-**Motivation:** Complete deliveries efficiently, stay on schedule, and minimise complications such as delays or failed drop-offs
+**Motivation :** Complete deliveries efficiently, stay on schedule, and minimise complications such as delays or failed drop-offs
 
-**Outcome:** Deliveries are completed on time with accurate status updates, navigation is smooth, and any delivery issues are handled quickly and clearly
+**Outcome :** Deliveries are completed on time with accurate status updates, navigation is smooth, and any delivery issues are handled quickly and clearly
 
 **Success looks like (after pain points are resolved) :**
-- Emma opens the dashboard and immediately sees today's top-selling products by category
-- She can filter by date range, category, and product in under 3 clicks
-- Trends are visualised as charts — no manual calculation required
-- Reports can be exported in CSV or PDF format in one click
-
+- Jojo can view his full delivery schedule and priorities at a glance
+- Routes are automatically optimised for efficiency and updated in real time
+- Delivery status can be updated in 1–2 taps with minimal interaction
+- The app works smoothly even with poor or unstable network (offline support or auto-sync)
+- Clear instructions are provided for failed deliveries (e.g., customer not home)
 
 **Core tasks :**
-1. View sales metrics dashboard (daily, weekly, monthly)
-2. Filter data by product, category, and time period
-3. Identify trending and best-selling products
-4. Export reports in standard format (CSV/PDF)
-5. Monitor category performance over time
+1. View daily delivery schedule and assigned orders
+2. Access order details and customer addresses
+3. Navigate to delivery locations efficiently
+4. Update delivery status in real time
+5. Handle failed delivery attempts with proper documentation
 
 ---
 
