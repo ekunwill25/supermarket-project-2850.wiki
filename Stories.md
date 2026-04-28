@@ -6,6 +6,7 @@
 
 **Why this persona was chosen :** Dave represents the majority of FreshMart's customer base — people who shop online out of convenience rather than preference. His pain points around slow checkouts and hard-to-find items are widely shared and directly map to core e-commerce problems the system must solve.
 
+---
 
 **Job Story:**
 When I finish work and want to unwind by doing my weekly shop on my phone, I want to quickly find my usual products and complete checkout without friction, so that I can relax without wasting time navigating a slow or confusing interface.
@@ -15,6 +16,8 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 **Motivation:** Get the weekly shop done as fast as possible with minimal effort
 
 **Outcome:** Order placed quickly, with confidence that items are in stock and delivery costs are clear upfront
+
+---
 
 **Success looks like (after pain points are resolved):**
 - Dave finds his regular items in under 30 seconds using search or a "previously ordered" shortcut
@@ -33,7 +36,9 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 
 ## Sarah — Warehouse Picker
 
-**Why this persona was chosen:** Sarah represents internal operational users whose efficiency directly affects customer satisfaction. Picking errors and delays caused by poor tooling lead to late or incorrect deliveries — making her experience critical to the system's overall quality.
+**Why this persona was chosen :** Sarah represents internal operational users whose efficiency directly affects customer satisfaction. Picking errors and delays caused by poor tooling lead to late or incorrect deliveries — making her experience critical to the system's overall quality.
+
+---
 
 **Job Story:**
 When I begin a new picking order at the start of my shift, I want to see a clear prioritised list showing each item's location and current stock level, so that I can move efficiently through the warehouse without wasting time searching for items or cross-referencing systems.
@@ -43,6 +48,8 @@ When I begin a new picking order at the start of my shift, I want to see a clear
 **Motivation:** Complete orders accurately and quickly without needing to look up extra information
 
 **Outcome:** Faster picking, fewer errors, ability to flag issues (substitutions, out-of-stock) without leaving the picking flow
+
+---
 
 **Success looks like (after pain points are resolved):**
 - Sarah opens a picking list and immediately sees items sorted by warehouse location
