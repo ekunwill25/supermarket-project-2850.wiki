@@ -242,8 +242,9 @@ Format: **As a [user], I want to [action], so that [benefit]**
 - As a delivery driver, I want clear guidance when a delivery fails (e.g., customer not at home), so that I know the correct next steps without confusion.
 
 **Acceptance criteria:**
-- [ ] Search returns relevant results within the top 5 shown
-- [ ] Previously ordered items are accessible from the home screen
-- [ ] Stock status and delivery estimate are visible on the product page
-- [ ] Checkout completes in 3 steps or fewer with no costs introduced after the basket stage
-- [ ] Pages load within 2 seconds on a standard mobile connection
+- [ ] Delivery schedule and all assigned orders are visible in a single dashboard
+- [ ] Routes are automatically optimised and update dynamically based on traffic or changes
+- [ ] Customer address includes map integration and clear delivery instructions
+- [ ] Delivery status can be updated in 1–2 taps
+- [ ] App supports offline mode or auto-sync when connection is restored
+- [ ] Navigation loads within 2 seconds and updates smoothly during transit
