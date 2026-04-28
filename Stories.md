@@ -106,7 +106,7 @@ When I am preparing a promotional campaign and need to identify which products t
 
 ---
 
-## Nami - A busy single mother
+## Nami — A busy single mother
 
 **Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
@@ -141,7 +141,7 @@ When I am preparing a promotional campaign and need to identify which products t
 
 ---
 
-## Jojo - A delivery driver
+## Jojo — A delivery driver
 **Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
 **Pain points:**
