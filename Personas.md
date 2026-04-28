@@ -151,7 +151,7 @@ Delays in accessing updated sales information
 ### Success looks like
 Emma can quickly access clear sales metrics and use the data to make informed marketing decisions and plan promotions. 
 
-## Persona 3 – Supermarket user/Single mother
+## Persona 4 – Supermarket user/Single mother
 
 ### Name
 
@@ -227,7 +227,7 @@ Lack of real-time updates on order status
 
 -----
 
-##  No.2
+##  Persona 4 – Delivery driver of the supermarket
 
 ### Name
 
