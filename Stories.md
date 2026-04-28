@@ -4,7 +4,7 @@
 ## Dave — Busy Office Worker
 
 
-**Why this persona was chosen: ** Dave represents the majority of FreshMart's customer base — people who shop online out of convenience rather than preference. His pain points around slow checkouts and hard-to-find items are widely shared and directly map to core e-commerce problems the system must solve.
+**Why this persona was chosen :** Dave represents the majority of FreshMart's customer base — people who shop online out of convenience rather than preference. His pain points around slow checkouts and hard-to-find items are widely shared and directly map to core e-commerce problems the system must solve.
 
 
 **Job Story:**
