@@ -96,11 +96,11 @@ When I am preparing a promotional campaign and need to identify which products t
 **Job Story :**
 When I'm busy with work and taking care of my children and need to order groceries on my mobile phone, I hope to be able to quickly find essential and frequently used items and complete the orders as easily as possible to ensure that I can focus most of my attention on my family.
 
-**Situation:** Planning a promotion or reviewing weekly business performance
+**Situation:** Busy throughout the day, often shopping on mobile while multitasking (e.g., breaks or while）
 
-**Motivation:** Quickly identify best-performing products and trends without manual data compilation
+**Motivation:** Get essential groceries quickly and reliably while staying within budget and managing limited attention
 
-**Outcome:** Informed decisions made faster, promotions targeted at the right products, reports ready to share with stakeholders
+**Outcome:** Order is placed efficiently, items are available (or sensibly substituted), and delivery arrives at a convenient and reliable time
 
 **Success looks like (after pain points are resolved) :**
 - Emma opens the dashboard and immediately sees today's top-selling products by category
