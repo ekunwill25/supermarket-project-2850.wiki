@@ -106,6 +106,41 @@ When I am preparing a promotional campaign and need to identify which products t
 
 ---
 
+## Nami - A busy single mother
+
+**Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
+
+**Pain points:**
+- Has to manually compile best-selling product data across categories
+- Cannot quickly identify trends without significant time investment
+- Makes decisions based on outdated or incomplete data
+- Reports are not in a format that can be easily shared with stakeholders
+
+**Job Story:**
+When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
+
+**Situation:** Planning a promotion or reviewing weekly business performance
+
+**Motivation:** Quickly identify best-performing products and trends without manual data compilation
+
+**Outcome:** Informed decisions made faster, promotions targeted at the right products, reports ready to share with stakeholders
+
+**Success looks like (after pain points are resolved):**
+- Emma opens the dashboard and immediately sees today's top-selling products by category
+- She can filter by date range, category, and product in under 3 clicks
+- Trends are visualised as charts — no manual calculation required
+- Reports can be exported in CSV or PDF format in one click
+
+
+**Core tasks:**
+1. View sales metrics dashboard (daily, weekly, monthly)
+2. Filter data by product, category, and time period
+3. Identify trending and best-selling products
+4. Export reports in standard format (CSV/PDF)
+5. Monitor category performance over time
+
+---
+
 # User Stories
 
 User stories focus on **what the system should do**.
