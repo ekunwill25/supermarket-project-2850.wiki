@@ -6,12 +6,6 @@
 
 **Why this persona was chosen:** Dave represents the majority of FreshMart's customer base — people who shop online out of convenience rather than preference. His pain points around slow checkouts and hard-to-find items are widely shared and directly map to core e-commerce problems the system must solve.
 
-**Pain points:**
-- Cannot quickly find frequently purchased items
-- Checkout process is slow and complicated
-- Pages load slowly during evening peak hours
-- Inventory status and pricing are not clearly visible early in the journey
-
 **Job Story:**
 When I finish work and want to unwind by doing my weekly shop on my phone, I want to quickly find my usual products and complete checkout without friction, so that I can relax without wasting time navigating a slow or confusing interface.
 
@@ -39,12 +33,6 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 ## Sarah — Warehouse Picker
 
 **Why this persona was chosen:** Sarah represents internal operational users whose efficiency directly affects customer satisfaction. Picking errors and delays caused by poor tooling lead to late or incorrect deliveries — making her experience critical to the system's overall quality.
-
-**Pain points:**
-- Picking lists are complex and hard to read quickly on mobile
-- Has to separately look up item location and then check stock availability
-- No way to flag substitutions or out-of-stock items in real time
-- Time wasted navigating between shelves without location guidance
 
 **Job Story:**
 When I begin a new picking order at the start of my shift, I want to see a clear prioritised list showing each item's location and current stock level, so that I can move efficiently through the warehouse without wasting time searching for items or cross-referencing systems.
@@ -75,12 +63,6 @@ When I begin a new picking order at the start of my shift, I want to see a clear
 
 **Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
-**Pain points:**
-- Has to manually compile best-selling product data across categories
-- Cannot quickly identify trends without significant time investment
-- Makes decisions based on outdated or incomplete data
-- Reports are not in a format that can be easily shared with stakeholders
-
 **Job Story:**
 When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
 
@@ -110,12 +92,6 @@ When I am preparing a promotional campaign and need to identify which products t
 
 **Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
-**Pain points:**
-- Has to manually compile best-selling product data across categories
-- Cannot quickly identify trends without significant time investment
-- Makes decisions based on outdated or incomplete data
-- Reports are not in a format that can be easily shared with stakeholders
-
 **Job Story:**
 When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
 
@@ -143,12 +119,6 @@ When I am preparing a promotional campaign and need to identify which products t
 
 ## Jojo — A delivery driver
 **Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
-
-**Pain points:**
-- Has to manually compile best-selling product data across categories
-- Cannot quickly identify trends without significant time investment
-- Makes decisions based on outdated or incomplete data
-- Reports are not in a format that can be easily shared with stakeholders
 
 **Job Story:**
 When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
