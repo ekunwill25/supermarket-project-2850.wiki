@@ -35,8 +35,6 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 
 **Why this persona was chosen :** Sarah represents internal operational users whose efficiency directly affects customer satisfaction. Picking errors and delays caused by poor tooling lead to late or incorrect deliveries — making her experience critical to the system's overall quality.
 
----
-
 **Job Story :**
 When I begin a new picking order at the start of my shift, I want to see a clear prioritised list showing each item's location and current stock level, so that I can move efficiently through the warehouse without wasting time searching for items or cross-referencing systems.
 
