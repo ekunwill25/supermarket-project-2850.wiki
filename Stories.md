@@ -1,7 +1,6 @@
 # Job Stories
 
-Job stories focus on **why the user needs something**.
-Format: **When [situation], I want to [action], so that [outcome]**
+
 
 ---
 
