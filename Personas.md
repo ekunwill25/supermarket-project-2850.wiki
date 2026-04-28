@@ -151,7 +151,7 @@ Delays in accessing updated sales information
 ### Success looks like
 Emma can quickly access clear sales metrics and use the data to make informed marketing decisions and plan promotions. 
 
-##  No.1
+## Persona 3 – Supermarket user/Single mother
 
 ### Name
 
