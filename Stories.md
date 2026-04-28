@@ -30,11 +30,6 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 - Pages load within 2 seconds even during peak hours
 - Stock availability and delivery estimates are visible on the product page before adding to basket
 
-**Research supporting this persona:**
-- Studies on mobile e-commerce show that 57% of users abandon a site if it takes more than 3 seconds to load (Google, 2018)
-- Nielsen Norman Group research indicates that users expect search to return relevant results within the first 5 results shown
-- Baymard Institute reports that unexpected costs at checkout are the #1 reason for cart abandonment (49% of cases)
-
 **Core tasks:**
 1. Search for products by name or category
 2. View product details including price, stock status, and delivery estimate
