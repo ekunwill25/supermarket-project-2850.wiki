@@ -117,9 +117,6 @@ Format: **As a [user], I want to [action], so that [benefit]**
 
 ## Dave — Customer Portal
 
-**Linked persona:** [Persona 1 – Customer (Dave)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)
-**Linked job story:** [Job Story 1 – Dave](#dave--busy-office-worker) (see above)
-
 **User Stories:**
 
 - As a customer, I want to search for products and see relevant results instantly, so that I can find what I need without browsing through irrelevant items.
@@ -139,9 +136,6 @@ Format: **As a [user], I want to [action], so that [benefit]**
 
 ## Sarah — Warehouse Portal
 
-**Linked persona:** [Persona 2 – Warehouse Worker (Sarah)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)
-**Linked job story:** [Job Story 2 – Sarah](#sarah--warehouse-picker) (see above)
-
 **User Stories:**
 
 - As a warehouse picker, I want to see a clear picking list sorted by shelf location, so that I can move through the warehouse in one efficient route without backtracking.
@@ -160,9 +154,6 @@ Format: **As a [user], I want to [action], so that [benefit]**
 ---
 
 ## Emma — Management Portal
-
-**Linked persona:** [Persona 3 – Management / Marketing (Emma)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing)
-**Linked job story:** [Job Story 3 – Emma](#emma--marketing-manager) (see above)
 
 **User Stories:**
 
