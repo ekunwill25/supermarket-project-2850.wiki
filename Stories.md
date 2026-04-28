@@ -1,7 +1,4 @@
 # Job Stories
-
-
-
 ---
 
 ## Dave — Busy Office Worker
@@ -84,11 +81,6 @@ When I begin a new picking order at the start of my shift, I want to see a clear
 
 ## Emma — Marketing Manager
 
-**Linked persona:** [Persona 3 – Management / Marketing (Emma)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing)
-**Linked user story:** [User Story 3 – Emma](#emma--management-portal) (see below)
-
-**System usage:** Management and marketing portal (desktop)
-
 **Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
 **Pain points:**
@@ -112,9 +104,6 @@ When I am preparing a promotional campaign and need to identify which products t
 - Trends are visualised as charts — no manual calculation required
 - Reports can be exported in CSV or PDF format in one click
 
-**Research supporting this persona:**
-- McKinsey research shows that data-driven organisations are 23x more likely to acquire customers and 19x more likely to be profitable
-- A study by Tableau found that 74% of business users feel overwhelmed or unhappy when dealing with data — highlighting the need for clear visual summaries
 
 **Core tasks:**
 1. View sales metrics dashboard (daily, weekly, monthly)
