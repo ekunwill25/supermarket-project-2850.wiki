@@ -6,9 +6,7 @@
 
 **Why this persona was chosen :** Dave represents the majority of FreshMart's customer base — people who shop online out of convenience rather than preference. His pain points around slow checkouts and hard-to-find items are widely shared and directly map to core e-commerce problems the system must solve.
 
----
-
-**Job Story:**
+**Job Story :**
 When I finish work and want to unwind by doing my weekly shop on my phone, I want to quickly find my usual products and complete checkout without friction, so that I can relax without wasting time navigating a slow or confusing interface.
 
 **Situation:** Tired after work, shopping on mobile during evening peak hours
@@ -17,15 +15,13 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 
 **Outcome:** Order placed quickly, with confidence that items are in stock and delivery costs are clear upfront
 
----
-
-**Success looks like (after pain points are resolved):**
+**Success looks like (after pain points are resolved) :**
 - Dave finds his regular items in under 30 seconds using search or a "previously ordered" shortcut
 - Checkout completes in 3 steps or fewer with no hidden costs revealed at the end
 - Pages load within 2 seconds even during peak hours
 - Stock availability and delivery estimates are visible on the product page before adding to basket
 
-**Core tasks:**
+**Core tasks :**
 1. Search for products by name or category
 2. View product details including price, stock status, and delivery estimate
 3. Add items to basket and modify quantities
@@ -40,7 +36,7 @@ When I finish work and want to unwind by doing my weekly shop on my phone, I wan
 
 ---
 
-**Job Story:**
+**Job Story :**
 When I begin a new picking order at the start of my shift, I want to see a clear prioritised list showing each item's location and current stock level, so that I can move efficiently through the warehouse without wasting time searching for items or cross-referencing systems.
 
 **Situation:** Start of a picking shift in a busy warehouse, using a mobile device
@@ -49,16 +45,14 @@ When I begin a new picking order at the start of my shift, I want to see a clear
 
 **Outcome:** Faster picking, fewer errors, ability to flag issues (substitutions, out-of-stock) without leaving the picking flow
 
----
-
-**Success looks like (after pain points are resolved):**
+**Success looks like (after pain points are resolved) :**
 - Sarah opens a picking list and immediately sees items sorted by warehouse location
 - Stock availability is shown inline — no separate lookup needed
 - She can mark an item as picked, substituted, or out-of-stock in one tap
 - Completed orders are automatically submitted without a separate step
 
 
-**Core tasks:**
+**Core tasks :**
 1. View assigned picking list for the current shift
 2. See product location and stock level for each item
 3. Mark items as picked, substituted, or out of stock
@@ -69,9 +63,9 @@ When I begin a new picking order at the start of my shift, I want to see a clear
 
 ## Emma — Marketing Manager
 
-**Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
+**Why this persona was chosen :** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
-**Job Story:**
+**Job Story :**
 When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
 
 **Situation:** Planning a promotion or reviewing weekly business performance
@@ -80,14 +74,14 @@ When I am preparing a promotional campaign and need to identify which products t
 
 **Outcome:** Informed decisions made faster, promotions targeted at the right products, reports ready to share with stakeholders
 
-**Success looks like (after pain points are resolved):**
+**Success looks like (after pain points are resolved) :**
 - Emma opens the dashboard and immediately sees today's top-selling products by category
 - She can filter by date range, category, and product in under 3 clicks
 - Trends are visualised as charts — no manual calculation required
 - Reports can be exported in CSV or PDF format in one click
 
 
-**Core tasks:**
+**Core tasks :**
 1. View sales metrics dashboard (daily, weekly, monthly)
 2. Filter data by product, category, and time period
 3. Identify trending and best-selling products
@@ -98,9 +92,9 @@ When I am preparing a promotional campaign and need to identify which products t
 
 ## Nami — A busy single mother
 
-**Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
+**Why this persona was chosen :** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
-**Job Story:**
+**Job Story :**
 When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
 
 **Situation:** Planning a promotion or reviewing weekly business performance
@@ -109,14 +103,14 @@ When I am preparing a promotional campaign and need to identify which products t
 
 **Outcome:** Informed decisions made faster, promotions targeted at the right products, reports ready to share with stakeholders
 
-**Success looks like (after pain points are resolved):**
+**Success looks like (after pain points are resolved) :**
 - Emma opens the dashboard and immediately sees today's top-selling products by category
 - She can filter by date range, category, and product in under 3 clicks
 - Trends are visualised as charts — no manual calculation required
 - Reports can be exported in CSV or PDF format in one click
 
 
-**Core tasks:**
+**Core tasks :**
 1. View sales metrics dashboard (daily, weekly, monthly)
 2. Filter data by product, category, and time period
 3. Identify trending and best-selling products
@@ -126,9 +120,9 @@ When I am preparing a promotional campaign and need to identify which products t
 ---
 
 ## Jojo — A delivery driver
-**Why this persona was chosen:** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
+**Why this persona was chosen :** Emma represents the management layer of the business — users who don't interact with products directly but whose decisions affect the entire supermarket's performance. Without clear data tooling, she wastes hours compiling reports manually, delaying decisions that have real commercial impact.
 
-**Job Story:**
+**Job Story :**
 When I am preparing a promotional campaign and need to identify which products to feature, I want to access an up-to-date dashboard that shows sales trends, best-sellers by category, and performance over time, so that I can make confident data-backed decisions without spending hours manually pulling together reports.
 
 **Situation:** Planning a promotion or reviewing weekly business performance
@@ -137,14 +131,14 @@ When I am preparing a promotional campaign and need to identify which products t
 
 **Outcome:** Informed decisions made faster, promotions targeted at the right products, reports ready to share with stakeholders
 
-**Success looks like (after pain points are resolved):**
+**Success looks like (after pain points are resolved) :**
 - Emma opens the dashboard and immediately sees today's top-selling products by category
 - She can filter by date range, category, and product in under 3 clicks
 - Trends are visualised as charts — no manual calculation required
 - Reports can be exported in CSV or PDF format in one click
 
 
-**Core tasks:**
+**Core tasks :**
 1. View sales metrics dashboard (daily, weekly, monthly)
 2. Filter data by product, category, and time period
 3. Identify trending and best-selling products
