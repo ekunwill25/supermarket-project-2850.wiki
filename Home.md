@@ -18,7 +18,7 @@ Have access to a dedicated analytics portal displaying sales metrics and trends.
 | Tanuushre Vejayan | Frontend | Backend | Database | Documentation |
 | Geoffrey Tong | Database | Backend | Frontend | Documentation |
 | Weiru Chen | Documentation | Database | Frontend | Backend |
-| Ekundayo William Ladepo | Backend | Documentation | Frontend | Database |
+| Ekundayo William Ladepo | Frontend | Documentation | Backend | Database |
 
 Primary Responsiblity: The main bulk of the specific members role, this should be their main focus and if there are any problems or bugs, it should come through to this person.
 
