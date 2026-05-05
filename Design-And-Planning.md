@@ -87,15 +87,13 @@
 
 ---
 
-# Product Introduction and Display
+# Product Introduction and Display (Wireframes Design)
 
-##  Main page
+##  Main System Selection Page (Customer / Warehouse / Management)
 
-### Function
+Designed as the entry point to the platform, allowing users to select the customer portal quickly. The layout ensures clear separation between systems to avoid confusion, explaining the contents and usage of the three portals. 
 
-This is the system page of our supermarket. It offers three options: customer portal, warehouse portal and management portal. In addition, it also explains the contents and usage of the three portals. 
-
-You can click the arrow below each portal to use it directly.
+<img width="3839" height="1936" alt="image" src="https://github.com/user-attachments/assets/ac5f8cce-7e41-4257-bbc1-d4d3cf23f43a" />
 
 ## Wireframes – Customer Portal (Persona-Based)
 These wireframes were developed based on the customer persona (Dave), focusing on speed, ease of use, and a seamless shopping experience across devices.
@@ -109,11 +107,6 @@ These wireframes were developed based on the customer persona (Dave), focusing o
 - Consistent design across all pages
 
 ### **Included Screens:**
-
-**Main System Selection Page (Customer / Warehouse / Management)**
-Designed as the entry point to the platform, allowing users to select the customer portal quickly. The layout ensures clear separation between systems to avoid confusion.
-
-<img width="3839" height="1936" alt="image" src="https://github.com/user-attachments/assets/ac5f8cce-7e41-4257-bbc1-d4d3cf23f43a" />
 
 **Customer Home / Shop Page - Category & Product Listing Page**
 
@@ -151,7 +144,129 @@ Displays a list of past and current orders, including delivery status and tracki
 
 <img width="3839" height="1971" alt="Image" src="https://github.com/user-attachments/assets/6edb14a7-210d-48c5-b8fb-073f47729d03" />
 
+---
+
+## Wireframes – Warehouse System (Persona-Based)
+
+These wireframes were developed based on identified warehouse staff personas, focusing on usability, efficiency, and clarity in high-paced environments.
+
+### Key Considerations:
+- Tablet-based interface with large touch targets
+- Minimal navigation steps for time-critical tasks
+- Clear visual hierarchy for stock and order information
+- Consistent layout across all features
+
+### Included Screens:
+
+**Warehouse Dashboard**
+
+Designed to provide a high-level overview of warehouse operations, with key metrics and quick actions accessible at a glance. Supports fast decision-making in a time-sensitive environment.
+<img width="3839" height="1943" alt="Image" src="https://github.com/user-attachments/assets/5f22196e-6dd5-4bd5-a2f1-1f2ebe3f7498" />
+
+**Scan Item**
+
+Optimised for rapid barcode input and immediate feedback, allowing staff to quickly retrieve product details and location with minimal interaction.
+
+<img width="3839" height="1936" alt="Image" src="https://github.com/user-attachments/assets/e6922bb3-7581-4881-b164-f737922b59bb" />
+
+Once product is found, product details, stock level and location is presented to the viewer.
+
+<img width="3839" height="1940" alt="Image" src="https://github.com/user-attachments/assets/4cb8dbf0-d564-430e-9d47-0da5b9aa97db" />
+
+**Inventory Management**
+Structured to display large volumes of stock data clearly, with emphasis on stock levels and status indicators (good, low, critical) to support efficient monitoring and restocking decisions.
+
+<img width="3839" height="1939" alt="Image" src="https://github.com/user-attachments/assets/e9e032c6-0d4c-4a47-aacb-4390521f65d7" />
+
+
+**Pick Orders**
+A list of current orders are displayed.
+
+<img width="3839" height="1940" alt="Image" src="https://github.com/user-attachments/assets/9f9c3d9f-d314-4acc-a5c2-03777e032837" />
+
+The system displays products which need to be selected for the order to be completed.
+
+<img width="3839" height="1709" alt="Image" src="https://github.com/user-attachments/assets/5a4652ff-5e95-4f13-a14f-51c7fe350184" />
+
+Designed to guide staff through order fulfilment step-by-step, highlighting item locations and progress to improve accuracy and reduce picking time.
+
+<img width="3839" height="1944" alt="Image" src="https://github.com/user-attachments/assets/3c933eca-a5a9-4dd7-9859-bba6b4432f45" />
+
+**Report Substitution/Unavailable Item**
+A step-based interface allowing warehouse staff to select an order, choose an item, and report it as out of stock, damaged, or substituted during picking.
+
+<img width="3839" height="1936" alt="Image" src="https://github.com/user-attachments/assets/362e3de3-e0dc-4945-81b5-e2c16c43daa9" />
+
+<img width="3839" height="1940" alt="Image" src="https://github.com/user-attachments/assets/f58cf53d-3af7-4f23-bd67-a8abc6873c38" />
+
+<img width="3839" height="1947" alt="Image" src="https://github.com/user-attachments/assets/ef96b592-aef2-4d81-afb5-cdcd4e3377a9" />
+
+
+**Dispatch Orders**
+A list of orders which need to be displayed are shown.
+
+<img width="3839" height="1937" alt="Image" src="https://github.com/user-attachments/assets/b24c79a1-2829-47e3-a4fa-4390bd6e754f" />
+
+Focused on verification and completion of outgoing orders, with a checklist-based flow to ensure accuracy before dispatch and reduce operational errors.
+
+<img width="3839" height="1939" alt="Image" src="https://github.com/user-attachments/assets/6e3559d4-eaeb-4938-a63b-d19a3de05ff9" />
+
+**Report Issue**
+Provides a simple and structured way for staff to log problems quickly, including categorisation and priority levels to support efficient issue tracking and resolution.
+
+<img width="3839" height="1942" alt="Image" src="https://github.com/user-attachments/assets/76221dd7-3cfb-4874-8acc-9c323f4d3b38" />
+
+<img width="3838" height="1941" alt="Image" src="https://github.com/user-attachments/assets/fee387ac-da8c-4414-9bfb-39b72361eae4" />
+
+---
+
+## Wireframes – Management Portal (Persona-Based)
+These wireframes were developed based on the management persona (Emma – Marketing Manager), focusing on data visibility, decision-making, and analytical insights.
+
+### **Key Considerations:**
+
+- Clear data visualisation for quick decision-making
+- Interactive charts and analytics for deeper insights
+- Structured layout for comparing performance metrics
+- Easy navigation between analytical sections
+- Consistent and professional dashboard design
+
+
+### **Included Screens:**
+
+**Management Dashboard**
+Designed to provide a high-level overview of business performance, including key metrics such as total sales, orders, customer growth, and trends. Supports quick strategic decision-making.
+
+<img width="3839" height="1600" alt="Image" src="https://github.com/user-attachments/assets/24902f03-be06-4269-a867-a87081186d80" />
+
+<img width="3839" height="1098" alt="Image" src="https://github.com/user-attachments/assets/44473149-f1be-4d7a-9ef9-14df369ec003" />
+
+**Sales Analytics**
+Displays detailed revenue, order trends, and performance metrics over time. Includes interactive charts (line and bar) with hover functionality for precise data insights.
+
+<img width="3839" height="1602" alt="Image" src="https://github.com/user-attachments/assets/970a32f8-485b-4d91-8896-1cb6da6a6c2e" />
+
+<img width="3839" height="1353" alt="Image" src="https://github.com/user-attachments/assets/a640edb8-dd38-418f-8a18-5aa424987fdb" />
+
+**Product Performance**
+Focused on tracking product sales, stock levels, and trends. Highlights top-performing products, low stock alerts, and slow-moving items to support inventory and marketing decisions.
+
+<img width="3839" height="1969" alt="Image" src="https://github.com/user-attachments/assets/f27374fc-58ed-4ccc-8d24-e9626336b522" />
+
+<img width="3839" height="1424" alt="Image" src="https://github.com/user-attachments/assets/350405ab-fd7a-4cc6-bf90-cf878b915d88" />
+
+**Customer Insights**
+Provides analysis of customer behaviour, including segmentation, acquisition trends, demographics, and spending patterns. Supports data-driven marketing and customer targeting strategies.
+
+<img width="3839" height="1718" alt="Image" src="https://github.com/user-attachments/assets/4a8f9bcd-8bba-4830-808a-6935fba5ecd6" />
+
+<img width="3838" height="1975" alt="Image" src="https://github.com/user-attachments/assets/bc472329-bde8-4b34-90bf-e192d7e1d3f2" />
+
+<img width="3838" height="746" alt="Image" src="https://github.com/user-attachments/assets/1f4c9bb1-3587-49b6-bd5f-fe96320981b7" />
+
+**Export Reports Functionality (Present on top right corner)**
+Allows users to export analytical data and reports for further use. Designed to support business reporting and stakeholder communication.
+
 ## Link to high-fidelity figma wireframe
 
 https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=XVCbuT9KT4xoFiRL-0&fullscreen=1
----
