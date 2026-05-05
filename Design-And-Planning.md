@@ -113,7 +113,7 @@ These wireframes were developed based on the customer persona (Dave), focusing o
 **Main System Selection Page (Customer / Warehouse / Management)**
 Designed as the entry point to the platform, allowing users to select the customer portal quickly. The layout ensures clear separation between systems to avoid confusion.
 
-<img width="3839" height="1936" alt="Image" src="https://github.com/user-attachments/assets/4044125c-3053-4e9b-90e4-29d5cdf93b9d" />
+<img width="3839" height="1936" alt="image" src="https://github.com/user-attachments/assets/ac5f8cce-7e41-4257-bbc1-d4d3cf23f43a" />
 
 **Customer Home / Shop Page - Category & Product Listing Page**
 
