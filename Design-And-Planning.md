@@ -97,53 +97,61 @@ This is the system page of our supermarket. It offers three options: customer po
 
 You can click the arrow below each portal to use it directly.
 
-### Physical display
+## Wireframes – Customer Portal (Persona-Based)
+These wireframes were developed based on the customer persona (Dave), focusing on speed, ease of use, and a seamless shopping experience across devices.
 
-![2961775349069_ pic](https://github.com/user-attachments/assets/80f03661-24fa-46ea-92da-5fc1466e897d)
+### **Key Considerations:**
 
+- Mobile-friendly interface with responsive layout
+- Fast navigation and minimal steps to complete purchases
+- Clear product visibility with search and category filtering
+- Smooth checkout and order tracking experience
+- Consistent design across all pages
+
+### **Included Screens:**
+
+**Main System Selection Page (Customer / Warehouse / Management)**
+Designed as the entry point to the platform, allowing users to select the customer portal quickly. The layout ensures clear separation between systems to avoid confusion.
+
+<img width="3839" height="1936" alt="Image" src="https://github.com/user-attachments/assets/4044125c-3053-4e9b-90e4-29d5cdf93b9d" />
+
+**Customer Home / Shop Page - Category & Product Listing Page**
+
+Designed to provide an engaging shopping experience with search functionality, categories, featured products, and promotions. Supports quick browsing and discovery of products. Image also displays products based on selected categories, allowing users to browse and filter items efficiently. Designed to reduce time spent searching for specific products.
+
+<img width="3839" height="1940" alt="Image" src="https://github.com/user-attachments/assets/1d680f68-7eef-428f-8447-c3b246b5b563" />
+
+<img width="3839" height="1940" alt="Image" src="https://github.com/user-attachments/assets/479d2375-2c57-4cb5-b752-8423ce99d335" />
+
+**Shopping Cart (Basket)**
+Provides a clear summary of selected items, pricing, and totals. Designed to allow users to easily modify quantities and review their order before checkout.
+
+<img width="3839" height="1936" alt="Image" src="https://github.com/user-attachments/assets/25d0ad13-9235-4d23-8844-5b0b4075b7b7" />
+
+<img width="3839" height="1938" alt="Image" src="https://github.com/user-attachments/assets/627abf88-48ea-47ab-8a05-138c06ac2415" />
+
+**Checkout Page**
+A structured form interface for entering delivery details, selecting delivery options, and completing payment. Designed for a smooth and secure checkout experience with minimal friction.
+
+<img width="3839" height="1563" alt="Image" src="https://github.com/user-attachments/assets/7e0fa94d-52dc-4a33-846f-8a45d9d65a77" />
+
+<img width="3839" height="1437" alt="Image" src="https://github.com/user-attachments/assets/3849ea37-e8f1-4c7f-bc66-ff29d9142b29" />
+
+**Login / Sign Up Page**
+Provides a simple authentication interface for users to create accounts or log in. Designed for quick access with minimal required input.
+
+<img width="3839" height="1944" alt="Image" src="https://github.com/user-attachments/assets/a1da4a50-23aa-4f56-8f8b-0780d8615168" />
+
+<img width="3839" height="1974" alt="Image" src="https://github.com/user-attachments/assets/afbf3a05-8b29-4fb8-ba16-7a7328dda366" />
+
+**Orders & Tracking Page**
+Displays a list of past and current orders, including delivery status and tracking updates. Designed to give users clear visibility of their purchases and delivery progress.
+
+<img width="3839" height="1974" alt="Image" src="https://github.com/user-attachments/assets/d2e92749-3915-4716-869e-10b56d1719ea" />
+
+<img width="3839" height="1971" alt="Image" src="https://github.com/user-attachments/assets/6edb14a7-210d-48c5-b8fb-073f47729d03" />
+
+## Link to high-fidelity figma wireframe
+
+https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=XVCbuT9KT4xoFiRL-0&fullscreen=1
 ---
-
-##  User Page
-
-### Function
-
-This is the supermarket page that the user sees. At the very top are the search bar and login options. You can use them to search for the product name to find it or log in to your own account.
-
-You can see the promotional products of the day as well as their current prices and original prices.
-
-In addition, the page also displays the most popular product categories at present. If you want to see other types of products, you can click the arrow on the right to view all categories.
-
-### Physical display
-![2941775348125_ pic](https://github.com/user-attachments/assets/7742deed-315f-4617-bd1a-f6ad9b7a9050)
-
----
-
-##  Shopping Cart
-
-### Function
-
-This is the page that the user sees when checking out. It shows each item selected by the user, as well as the quantity and total price of each item.
-
-On the right is the order summary, where you can see the total price of the goods, VAT, discounts and delivery fees. In addition, you can choose whether to use the discount or not.
-
-### Physical display
-![2911775348070_ pic](https://github.com/user-attachments/assets/f2bd10cd-2344-48ee-b02f-a62c05ca1be9)
-
----
-
-##  Picking System
-
-### Function
-
-This is a product developed for supermarket pickers. Pickers can find the location and inventory quantity of the product by scanning the barcode of the product or entering the product number.
-
-### Physical display
-![2951775348196_ pic](https://github.com/user-attachments/assets/3f6f3ebc-7396-4a53-8aed-ba978395508c)
-
----
-
-
-
-
-
-
