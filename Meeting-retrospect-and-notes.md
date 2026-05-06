@@ -48,5 +48,7 @@
 
 
 ---
-
+| | |
+|------|----------------------|
+| The sixth meeting | Based on the current progress of the project, we have clarified task responsibilities among team members. One member will be responsible for submitting the final poster and repository, while two main speakers will lead the poster presentation. All team members are expected to have a general understanding of each part of the system so they can explain how different components work together. For the poster, we agreed that it should include both images and clear text explanations. The content should be well-structured, showing the logical flow of the project. Each member should explain their contribution in their own context, including how the project was built, the development process, its impact, and the learning experience. The presentation will combine both the poster and the live website demonstration, allowing us to show examples while explaining key points. Regarding website improvements, several issues were identified. These include adding clear instructions on how to set the port to public and how to copy and share the URL. The payment system needs to be fixed, as expired credit cards are currently still accepted. Additionally, the warehouse scanning feature should be improved as an advanced function. We also noted that the sign-out function in the management portal is not working properly, and access control needs adjustment since warehouse staff can currently access the management portal. The data graph functionality in the management portal should also be tested and verified. | 
 
