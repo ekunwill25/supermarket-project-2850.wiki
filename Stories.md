@@ -248,3 +248,22 @@ Format: **As a [user], I want to [action], so that [benefit]**
 - [ ] Delivery status can be updated in 1–2 taps
 - [ ] App supports offline mode or auto-sync when connection is restored
 - [ ] Navigation loads within 2 seconds and updates smoothly during transit
+
+## User Story Prioritisation
+
+| User Story | Persona | Priority | Sprint | Reason |
+|---|---|---|---|---|
+| Customer can browse and search products | Dave | Must Have | 1 | Core functionality — nothing else works without a product catalogue |
+| Customer can add items to basket | Dave | Must Have | 1 | Required before any order can be placed |
+| Customer can complete checkout and place order | Dave | Must Have | 1 | Primary customer journey — highest business value |
+| Warehouse picker can view picking list | Sarah | Must Have | 2 | Core staff functionality needed once orders exist |
+| Warehouse picker can mark items as picked/substituted/out of stock | Sarah | Must Have | 2 | Without this, orders cannot be fulfilled |
+| Manager can view sales dashboard | Emma | Should Have | 2 | Important for management portal but not blocking customer flow |
+| Customer can select delivery slot | Dave | Should Have | 2 | Enhances checkout but basic order placement comes first |
+| Manager can filter sales data by category and date | Emma | Should Have | 3 | Builds on dashboard — useful but not core |
+| Manager can export sales report as CSV | Emma | Could Have | 3 | Adds value but system works without it |
+| Auth guards preventing cross-portal access | All | Should Have | 3 | Security feature — added once core portals were functional |
+
+### How priorities evolved
+
+Initially all features were treated with equal weight, which caused the team to spread effort too thinly in Sprint 1. After feedback from the product owner in Meeting 4 — where he told us we were behind and that main features needed to be complete before Easter — we formally prioritised Must Have stories for Sprint 2 and deferred Should Have and Could Have features to Sprint 3. This is reflected in our meeting notes and the weekly planning log in Design And Planning.
