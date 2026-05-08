@@ -249,7 +249,7 @@ Format: **As a [user], I want to [action], so that [benefit]**
 - [ ] App supports offline mode or auto-sync when connection is restored
 - [ ] Navigation loads within 2 seconds and updates smoothly during transit
 
-## User Story Prioritisation
+# User Story Prioritisation
 
 | User Story | Persona | Priority | Sprint | Reason |
 |---|---|---|---|---|
@@ -264,6 +264,6 @@ Format: **As a [user], I want to [action], so that [benefit]**
 | Manager can export sales report as CSV | Emma | Could Have | 3 | Adds value but system works without it |
 | Auth guards preventing cross-portal access | All | Should Have | 3 | Security feature — added once core portals were functional |
 
-### How priorities evolved
+## How priorities evolved
 
 Initially all features were treated with equal weight, which caused the team to spread effort too thinly in Sprint 1. After feedback from the product owner in Meeting 4 — where he told us we were behind and that main features needed to be complete before Easter — we formally prioritised Must Have stories for Sprint 2 and deferred Should Have and Could Have features to Sprint 3. This is reflected in our meeting notes and the weekly planning log in Design And Planning.
