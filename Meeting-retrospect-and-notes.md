@@ -36,7 +36,7 @@
 ---
 | | |
 |------|----------------------|
-| The third meeting | This was an online meeting that we decided to host using Microsoft Teams. We decided on our type of supermarket, and we picked a wholesale supermarket like Costco, so that we are able to sell a wider variety of goods of our choice. We picked on goods such as：【  Alcohol、Breakfast、 Cheese and diary、 Meat、 Organic Snacks、 Seafood、 Cleaning supplies、 Emergency kits and supplies、Health and personal care、 Laundry Detergent and supplies、 Papper and plastic product 】. And after the meeting, we conducted research on | 
+| The third meeting | This was an online meeting that we decided to host using Microsoft Teams. We decided on our type of supermarket, and we picked a wholesale supermarket like Costco, so that we are able to sell a wider variety of goods of our choice. We picked on goods such as：【  Alcohol、Breakfast、 Cheese and diary、 Meat、 Organic Snacks、 Seafood、 Cleaning supplies、 Emergency kits and supplies、Health and personal care、 Laundry Detergent and supplies、 Papper and plastic product 】. And after the meeting, we conducted research on supermarket resources and how to create it using our chosen tech stack. | 
 
 ---
 | | |
