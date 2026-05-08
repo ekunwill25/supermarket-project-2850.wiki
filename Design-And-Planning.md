@@ -85,6 +85,26 @@
 | April 11th | REST API endpoints were implemented and connected to the frontend. Issues such as CORS errors and data fetching problems were identified and resolved to ensure smooth communication between frontend and backend. The system was tested end-to-end, confirming that product data could be successfully retrieved and displayed. |
 | April 22nd | Big week for bug fixing across the customer portal. Fixed the search bar locking into the "Cleaning" category, it now filters live without touching the active category. Basket items were showing incorrectly (#70) because the basket page was reading from a hardcoded product list — switched it to read from localStorage metadata saved when items are added, with a backend fallback. The + button on the home page wasn't updating properly, fixed by keeping products in memory so the page re-renders without refetching every time. Category cards on the home page now actually filter to the right category, by matching the exact names from the backend. Made the orders page properly responsive, on mobile the layout stacks, items scroll sideways and the filter tabs no longer break. Added a My Favourites section to the sidebar on the products page, clicking heart on a product saves it and it shows up as its own category. Also did a full README update to reflect where the project actually is: correct tech stack, file structure, all pages and API endpoints listed with their current status, and proper setup instructions. |
 
+## Week 6
+
+| Date | What happened |
+|------|---------------|
+| April 28th | Focused on completing the warehouse portal. Implemented the picking list sorted by shelf location, live stock levels shown inline on each item, and single-tap marking for picked, substituted, or out of stock. Justification: Directly addresses Sarah's pain points identified in her job story — reducing time wasted searching and simplifying order fulfilment. Added progress bar to picking flow to give Sarah real-time feedback on order completion. |
+| April 29th | Completed the management portal dashboard with sales charts, category filtering, and date range selection. Implemented CSV export functionality. Justification: Addresses Emma's need for quick, filterable data visualisation without requiring manual calculation. Used Chart.js for visual summaries over raw tables, following research that shows visual data is faster to interpret for business decision-making. |
+| April 30th | Began implementing auth guards across all three portals. Justification: Access control was identified in Meeting 6 as a critical issue — warehouse staff were able to access the management portal, which is a security risk. Added animated unauthorised access overlay with redirect. Fixed sign-out function on management portal which had no onclick handler attached. |
+
+---
+
+## Week 7
+
+| Date | What happened |
+|------|---------------|
+| May 1st | Conducted end-to-end testing for all three persona journeys — Dave placing an order, Sarah fulfilling a picking order, and Emma exporting a sales report. All three journeys passed. Minor issues found and fixed: basket badge showed stale count on page load (fixed by calling renderBadge() on init), and progress bar did not reset between warehouse orders (fixed by calling resetPickState() on order selection). |
+| May 2nd | Conducted usability testing with team members acting as each persona. All three scenarios passed. Fixed export toast showing .EXCEL instead of .csv by normalising format label. Ran accessibility audit — found management sidebar text colour #9ca3af had a contrast ratio below WCAG AA minimum of 4.5:1. Fixed by updating to #374151. |
+| May 3rd | Ran responsive testing across mobile (375px), tablet (768px), and desktop (1440px) for all three portals. All passed. Completed integration testing — confirmed POST /orders correctly deducts inventory, GET /inventory/{productId} returns correct stock level with colour coding, and POST /inventory/seed is idempotent. |
+| May 4th | Full regression test run after auth guard implementation. Found warehouse portal All Portals links used incorrect relative path ../../index.html — fixed to ../../../index.html across all 7 warehouse pages. All regression tests passed. Merged final branches to main ahead of submission deadline. |
+| May 5th | Final checks completed. Verified payment validation (expired cards now correctly rejected), confirmed data graph functionality in management portal, and updated README with port setup instructions. Poster finalised for submission. Repository prepared for final push before deadline. |
+
 ---
 
 # Product Introduction and Display (Wireframes Design)
