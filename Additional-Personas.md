@@ -153,3 +153,17 @@ Customers not available at delivery time
 Lack of clear instructions for handling failed deliveries.
 
 ----
+
+### How Nami influenced the system
+Nami's pain points around slow mobile performance and difficulty finding 
+repeat purchases directly reinforced design decisions already made for Dave:
+- Previously ordered items surfaced on the home screen (Recognition over Recall)
+- Mobile-first responsive layout
+- Basket updates without full page reload
+- Stock availability shown before checkout to prevent substitution surprises
+
+### How Jojo influenced the system
+Jojo represents a delivery driver role that is outside the current scope of 
+the system. His persona was created to document a potential future extension — 
+a driver portal showing delivery schedules and real-time status updates. 
+This was deprioritised as a Could Have feature in Sprint 3 due to time constraints.
