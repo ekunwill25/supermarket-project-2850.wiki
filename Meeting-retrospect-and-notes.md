@@ -20,6 +20,7 @@
 | 3 | Discuss the goods to be sold in the supermarket and decide on the rotational staff for each week | Collect the difficulties encountered in the work and ask the Product Owner | 4/4 【William】 【Chen】 【Geoffrey】 【Vjay】|
 | 4 | The Product Owner pointed out the problems of our work and showed us the correct template | Show the Product Owner the changes of our github and get suggestions | 4/4 【William】 【Chen】 【Geoffrey】 【Vjay】|
 | 5 | Discuss the filling of primary and secondary responsibilities on the Home page/decide on a date to merge all pull requests and the time of the meeting next week | Show the Product Owner our current work results and ask for suggestions on the holiday work | 4/4 【William】 【Chen】 【Geoffrey】 【Vjay】|
+| 6 | Discussed the final changes to the webapp, with the minor bugs being spotted. | N/A | 3/4 【Chen】 【Geoffrey】 【Vjay】(William had an interview) |
 ---
 
 ## Detailed Meeting Content 
