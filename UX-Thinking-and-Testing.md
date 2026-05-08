@@ -91,26 +91,26 @@ ensures that every feature exists for a justified reason rather than as an assum
 |---|---|---|
 | Search bar visible on every page | [Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer) shops quickly after work and needs to find items without navigating category menus. A persistent search bar removes the need to return to the home screen first | [Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer) |
 | Previously ordered items on home screen | Reduces time to reorder regular items. Nielsen's Recognition over Recall principle supports showing past orders rather than expecting [Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer) to remember them | [Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer) |
-| Stock status shown on product page | Prevents the frustration of discovering an item is unavailable at checkout. Norman's Visibility principle supports surfacing this information as early as possible | [[Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer) |
-| Checkout in 3 steps or fewer | Dave has limited time and patience. Baymard Institute research shows that long checkout flows are a primary driver of cart abandonment | [[Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer) |
-| Delivery cost shown at basket stage | Baymard Institute reports that unexpected costs at checkout are the number one reason for cart abandonment, accounting for 49% of cases | [[Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer) |
+| Stock status shown on product page | Prevents the frustration of discovering an item is unavailable at checkout. Norman's Visibility principle supports surfacing this information as early as possible | [[Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)] |
+| Checkout in 3 steps or fewer | Dave has limited time and patience. Baymard Institute research shows that long checkout flows are a primary driver of cart abandonment | [[Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)] |
+| Delivery cost shown at basket stage | Baymard Institute reports that unexpected costs at checkout are the number one reason for cart abandonment, accounting for 49% of cases | [[Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)] |
 
 ### Warehouse Portal
 
 | Decision | Rationale | Linked persona |
 |---|---|---|
-| Picking list sorted by shelf location | Prevents backtracking across the warehouse. Warehouse management research shows location-guided picking reduces picking time by up to 40% compared to unstructured lists | [[Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker) |
+| Picking list sorted by shelf location | Prevents backtracking across the warehouse. Warehouse management research shows location-guided picking reduces picking time by up to 40% compared to unstructured lists | [[Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)] |
 | Stock level shown inline on picking list | Eliminates the need to switch apps or check a separate system. Norman's Mapping principle supports keeping the digital list aligned with what [Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker) will physically encounter on the shelf | [Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker) |
-| Single-tap to mark picked / substituted / out of stock | Sarah is physically moving and often using one hand. Mobile UX research shows that tasks requiring more than 3 taps in a warehouse environment are frequently abandoned or delayed | [[Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker) |
-| Mobile-first layout | Sarah uses a tablet or phone on the warehouse floor, not a desktop. Designing for the smallest screen first ensures the interface works in the environment where it will actually be used | [[Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker) |
+| Single-tap to mark picked / substituted / out of stock | Sarah is physically moving and often using one hand. Mobile UX research shows that tasks requiring more than 3 taps in a warehouse environment are frequently abandoned or delayed | [[Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)] |
+| Mobile-first layout | Sarah uses a tablet or phone on the warehouse floor, not a desktop. Designing for the smallest screen first ensures the interface works in the environment where it will actually be used | [[Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)] |
 
 ### Management Portal
 
 | Decision | Rationale | Linked persona |
 |---|---|---|
 | Dashboard loads with today's top sellers by default | Emma needs an immediate overview without configuring filters first. Nielsen's Recognition over Recall principle supports showing the most relevant data without requiring [Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing) to set it up each session | [Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing) |
-| Trends shown as charts not tables | Visual summaries are faster to interpret than raw data. A Tableau study found that 74% of business users feel overwhelmed by raw data, supporting the use of visual representations | [[Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing) |
-| Filter by product, category, and date range | Emma needs to drill into specific segments when planning promotions. Without filtering, she would have to manually scan all data to find what is relevant to a specific campaign | [[Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing) |
+| Trends shown as charts not tables | Visual summaries are faster to interpret than raw data. A Tableau study found that 74% of business users feel overwhelmed by raw data, supporting the use of visual representations | [[Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing)] |
+| Filter by product, category, and date range | Emma needs to drill into specific segments when planning promotions. Without filtering, she would have to manually scan all data to find what is relevant to a specific campaign | [[Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing)] |
 | One-click CSV / PDF export | Reports need to be shared with stakeholders who may not have access to the system. Reducing this to one click removes friction from a task [Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing) performs regularly | [Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing) |
 
 ---
@@ -126,11 +126,9 @@ contribute to and comment on designs simultaneously without version conflicts.
 
 | Portal | Wireframe link | Status |
 |---|---|---|
-| Customer Portal | [[View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fcustomer)](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fcustomer) | ✅ Complete |
-| Warehouse Portal | [[View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fwarehouse)](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fwarehouse) | ✅ Complete |
-| Management Portal | [[View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fmanagement)](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fmanagement) | ✅ Complete |
-
-> Replace the `#` links above with your actual Figma URLs.
+| Customer Portal | [[View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fcustomer)] | ✅ Complete |
+| Warehouse Portal | [[View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fwarehouse)] | ✅ Complete |
+| Management Portal | [[View in Figma](https://www.figma.com/make/SPuHmUGxoUyzx7uGWxa4Jn/Warehouse-Management-System?p=f&t=bSosNU1R3Ds2sh9S-0&preview-route=%2Fmanagement)] | ✅ Complete |
 
 ### Wireframe design rationale
 - Low-fidelity wireframes were produced first to agree on layout and flow 
@@ -210,8 +208,7 @@ correct total being shown at checkout.
 #### Journey 1 — Customer places an order ([Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer))
 
 **Linked persona:** [Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-1--customer)
-**Linked user story:** [[User Story 1 – Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#dave--customer-portal)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#dave--customer-portal)
-
+**Linked user story:** [[User Story 1 – Dave](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#dave--customer-portal)]
 | Step | Action | Expected result | Outcome |
 |---|---|---|---|
 | 1 | User opens the customer portal | Home page loads with featured products and previously ordered items visible | ✅ Pass |
@@ -228,7 +225,7 @@ correct total being shown at checkout.
 #### Journey 2 — Warehouse picker fulfils an order ([Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker))
 
 **Linked persona:** [Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-2--warehouse-worker)
-**Linked user story:** [[User Story 2 – Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#sarah--warehouse-portal)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#sarah--warehouse-portal)
+**Linked user story:** [[User Story 2 – Sarah](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#sarah--warehouse-portal)]
 
 | Step | Action | Expected result | Outcome |
 |---|---|---|---|
@@ -246,7 +243,7 @@ correct total being shown at checkout.
 #### Journey 3 — Manager exports a sales report ([Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing))
 
 **Linked persona:** [Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Personas#persona-3--management--marketing)
-**Linked user story:** [[User Story 3 – Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#emma--management-portal)](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#emma--management-portal)
+**Linked user story:** [[User Story 3 – Emma](https://github.com/ekunwill25/supermarket-project-2850/wiki/Stories#emma--management-portal)]
 
 | Step | Action | Expected result | Outcome |
 |---|---|---|---|
