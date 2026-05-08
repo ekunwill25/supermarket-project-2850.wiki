@@ -1,3 +1,4 @@
+# Class Diagram
 ![database image](https://files.catbox.moe/9ftoaq.png)
 
 This document explains the rationale behind the entity design of the supermarket web application database. For each entity, it covers: why the entity exists, how it was modelled, the relationships it participates in, and an explanation of its primary and foreign keys.
